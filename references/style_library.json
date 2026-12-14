@@ -1,0 +1,3838 @@
+{
+  "source": "https://github.com/yang0/handraw-style",
+  "source_file": "STYLES.md",
+  "total": 382,
+  "groups": [
+    "FA",
+    "FB",
+    "FC",
+    "FD",
+    "FE",
+    "FF",
+    "FG",
+    "FH",
+    "FI"
+  ],
+  "styles": [
+    {
+      "number": 1,
+      "code": "FA-001",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Playful Deadpan Doodle",
+      "author": "Gemma Correll",
+      "traits_zh": "松散黑线、怪萌人物、少量点色、白底、日常吐槽与尴尬幽默；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FA/FA-001.webp"
+    },
+    {
+      "number": 2,
+      "code": "FA-002",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Conceptual Continuous-Line Editorial",
+      "author": "Saul Steinberg",
+      "traits_zh": "极简线描、连续线、概念隐喻、人与空间一体化、智性幽默。",
+      "ref_image": "images/individual/FA/FA-002.webp"
+    },
+    {
+      "number": 3,
+      "code": "FA-003",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Fine-Line Urban Miniature",
+      "author": "Jean-Jacques Sempé",
+      "traits_zh": "极细钢笔线、小人物大空间、大量留白、温柔法式都市幽默。",
+      "ref_image": "images/individual/FA/FA-003.webp"
+    },
+    {
+      "number": 4,
+      "code": "FA-004",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Awkward Minimal Ink Cartoon",
+      "author": "James Thurber",
+      "traits_zh": "故意笨拙的极简线条、比例失衡、几笔成形、冷幽默。",
+      "ref_image": "images/individual/FA/FA-004.webp"
+    },
+    {
+      "number": 5,
+      "code": "FA-005",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Childlike Free-Line Humor",
+      "author": "Shel Silverstein",
+      "traits_zh": "极简黑线、儿童式自由造型、荒诞动作、低细节。",
+      "ref_image": "images/individual/FA/FA-005.webp"
+    },
+    {
+      "number": 6,
+      "code": "FA-006",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Victorian Crosshatch Gothic Cartoon",
+      "author": "Edward Gorey",
+      "traits_zh": "黑白钢笔、密集排线、维多利亚气息、古怪冷峻黑色幽默。",
+      "ref_image": "images/individual/FA/FA-006.webp"
+    },
+    {
+      "number": 7,
+      "code": "FA-007",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Frenetic Scratch-Ink Caricature",
+      "author": "Ronald Searle",
+      "traits_zh": "狂躁钢笔、断裂墨线、细长人体、尖锐夸张、动态极强。",
+      "ref_image": "images/individual/FA/FA-007.webp"
+    },
+    {
+      "number": 8,
+      "code": "FA-008",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Nervous Urban Notebook Cartoon",
+      "author": "Roz Chast",
+      "traits_zh": "神经质手绘、歪斜线条、手写文字、都市焦虑式喜剧；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FA/FA-008.webp"
+    },
+    {
+      "number": 9,
+      "code": "FA-009",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Raw Zine Diary Cartoon",
+      "author": "Lynda Barry",
+      "traits_zh": "粗糙手帐、Zine 感、手写字、原始情绪、反精致；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；保留纸纹、颗粒、套印或手工媒介的不完美，强化独立出版物的触感。",
+      "ref_image": "images/individual/FA/FA-009.webp"
+    },
+    {
+      "number": 10,
+      "code": "FA-010",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Geometric Literary Deadpan",
+      "author": "Tom Gauld",
+      "traits_zh": "极小几何人物、极简场景、文学/科技梗、冷面幽默；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FA/FA-010.webp"
+    },
+    {
+      "number": 11,
+      "code": "FA-011",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Deliberately Bad Absurd Doodle",
+      "author": "David Shrigley",
+      "traits_zh": "故意画坏、粗糙黑线、幼稚造型、荒诞文字、强 meme 感；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FA/FA-011.webp"
+    },
+    {
+      "number": 12,
+      "code": "FA-012",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Minimal Visual-Pun Editorial",
+      "author": "Christoph Niemann",
+      "traits_zh": "极简概念设计、物体重解释、视觉双关、脑洞型构图；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FA/FA-012.webp"
+    },
+    {
+      "number": 13,
+      "code": "FA-013",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Bold Flat Everyday Satire",
+      "author": "Jean Jullien",
+      "traits_zh": "粗黑轮廓、扁平色块、现代人物、互联网生活讽刺；以醒目外轮廓和大形组织人物，五官少而有力，动作通过肩胯与手脚方向直接传达；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FA/FA-013.webp"
+    },
+    {
+      "number": 14,
+      "code": "FA-014",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Handwritten British Anti-Inspiration Cartoon",
+      "author": "Mr Bingo",
+      "traits_zh": "随手钢笔、手写字、恶趣味、英式反鸡汤幽默；保留明显手绘笔压、停顿与轻微不齐整感，让轮廓产生真实纸上绘制的节奏；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FA/FA-014.webp"
+    },
+    {
+      "number": 15,
+      "code": "FA-015",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Soft Relationship Editorial Line Art",
+      "author": "Brian Rea",
+      "traits_zh": "极简人物线稿、人与关系、柔和色块、生活型社论；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；配色控制在柔和低刺激色域，用少量点色区分层次，背景保持轻和干净。",
+      "ref_image": "images/individual/FA/FA-015.webp"
+    },
+    {
+      "number": 16,
+      "code": "FA-016",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Raw Emotional Internet Doodle",
+      "author": "Rubyetc",
+      "traits_zh": "粗糙黑线、极简人体、心理情绪、自嘲式互联网漫画；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；保留纸纹、颗粒、套印或手工媒介的不完美，强化独立出版物的触感。",
+      "ref_image": "images/individual/FA/FA-016.webp"
+    },
+    {
+      "number": 17,
+      "code": "FA-017",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Black-and-White Reaction Diary Cartoon",
+      "author": "Sarah Andersen",
+      "traits_zh": "黑白简线、圆眼反应表情、松散黑发、日常衣着；人物常与小动物或生活物件并置，依靠简单轮廓和大面积留白塑造轻松的生活漫画感。",
+      "ref_image": "images/individual/FA/FA-017.webp"
+    },
+    {
+      "number": 18,
+      "code": "FA-018",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Minimal Deadpan Dialogue Cartoon",
+      "author": "Poorly Drawn Lines / Reza Farazmand",
+      "traits_zh": "极简圆头人物、面无表情、简单动物、灰蓝与米色小色块；人物和动物以干净轮廓置于白底中，靠冷淡姿态和微小关系制造荒诞幽默。",
+      "ref_image": "images/individual/FA/FA-018.webp"
+    },
+    {
+      "number": 19,
+      "code": "FA-019",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Explosive Webcomic Exaggeration",
+      "author": "The Oatmeal / Matthew Inman",
+      "traits_zh": "粗黑线、夸张圆眼、张大嘴、头发和四肢大幅甩动；人物常与动物同框，以强烈动作、巨大表情和少量灰黑色块形成爆发式网络漫画效果。",
+      "ref_image": "images/individual/FA/FA-019.webp"
+    },
+    {
+      "number": 20,
+      "code": "FA-020",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Low-Fi Frenzy Cartoon",
+      "author": "Allie Brosh",
+      "traits_zh": "粗糙鼠绘感、黑色乱发、极端大眼大嘴、粉色大色块、单人失控动作；保留低保真数字涂画的不规整轮廓和直接粗粝的互联网幽默。",
+      "ref_image": "images/individual/FA/FA-020.webp"
+    },
+    {
+      "number": 21,
+      "code": "FA-021",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Watercolor Handwritten Life Notes",
+      "author": "Mari Andrew",
+      "traits_zh": "极简女性人物、细黑线、细长四肢、柔和水彩点染；以红色心形等单一物件承载生活情绪，画面保持白底、留白和轻微纸张质感。",
+      "ref_image": "images/individual/FA/FA-021.webp"
+    },
+    {
+      "number": 22,
+      "code": "FA-022",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Flat Everyday Women Lifestyle",
+      "author": "Sally Nixon",
+      "traits_zh": "蓬松手绘线稿、质朴低饱和粉彩色块平涂、松弛生活速写感、克制留白与温暖呼吸感。",
+      "ref_image": "images/individual/FA/FA-022.webp"
+    },
+    {
+      "number": 23,
+      "code": "FA-023",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Warm Minimal Female Line Cartoon",
+      "author": "Agathe Sorlet",
+      "traits_zh": "极简黑色钢笔细线、克制几何平涂、少量高饱和暖色点睛、大面积纯净留白背景、亲密松弛的图形速写感。",
+      "ref_image": "images/individual/FA/FA-023.webp"
+    },
+    {
+      "number": 24,
+      "code": "FA-024",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Geometric Fashion Deadpan",
+      "author": "Jean-Michel Tixier",
+      "traits_zh": "夸张大头、松散黑色短线、冷面人物、横条纹上衣、灰黑与浅色块；人物比例故意不协调，依靠简化脸部和粗略纹理形成时尚而疏离的幽默感。",
+      "ref_image": "images/individual/FA/FA-024.webp"
+    },
+    {
+      "number": 25,
+      "code": "FA-025",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "One-Panel Absurd Social Cartoon",
+      "author": "Gary Larson",
+      "traits_zh": "单格漫画、极简黑线、细长人物与动物并置、荒诞社会情境；人物和动物以克制的姿态和少量灰绿色块呈现一本正经的反逻辑幽默。",
+      "ref_image": "images/individual/FA/FA-025.webp"
+    },
+    {
+      "number": 26,
+      "code": "FA-026",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Dense Silent Physical Comedy",
+      "author": "Sergio Aragonés",
+      "traits_zh": "密集小动物和小人物、粗黑线、夸张鼻子与张嘴大笑、四肢向外伸展；画面充满无字肢体喜剧和拥挤的动作信息。",
+      "ref_image": "images/individual/FA/FA-026.webp"
+    },
+    {
+      "number": 27,
+      "code": "FA-027",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Underground Crosshatched Grotesque Cartoon",
+      "author": "R. Crumb",
+      "traits_zh": "黑色密排线、粗重轮廓、坐姿人物、夸张而不修饰的人体比例；皮肤、头发和衣物依靠密集交叉排线塑造，带有地下漫画的粗粝与怪诞。",
+      "ref_image": "images/individual/FA/FA-027.webp"
+    },
+    {
+      "number": 28,
+      "code": "FA-028",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Retro Detached American Comic",
+      "author": "Daniel Clowes",
+      "traits_zh": "黑色齐肩直发、方形眼镜、条纹上衣与绿色外套、冷静平涂色块；人物正面站立、表情疏离，画面具有复古美式成人漫画的克制感。",
+      "ref_image": "images/individual/FA/FA-028.webp"
+    },
+    {
+      "number": 29,
+      "code": "FA-029",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Geometric Diagrammatic Narrative",
+      "author": "Chris Ware",
+      "traits_zh": "几何精密线条、孤立小人物、公交站牌与城市方块、信息图式留白；人物和环境由规整矩形与细线组成，色彩克制，叙事像一张安静的城市图表。",
+      "ref_image": "images/individual/FA/FA-029.webp"
+    },
+    {
+      "number": 30,
+      "code": "FA-030",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Clean Urban Solitude Comic",
+      "author": "Adrian Tomine",
+      "traits_zh": "清晰细线、年轻亚洲女性半身像、深色外套、低饱和肤色与黑发；人物侧身回望，表情安静克制，背景留白，呈现都市观察和轻微疏离。",
+      "ref_image": "images/individual/FA/FA-030.webp"
+    },
+    {
+      "number": 31,
+      "code": "FA-031",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "High-Contrast Black-White Memoir Cartoon",
+      "author": "Marjane Satrapi",
+      "traits_zh": "黑白高对比、粗黑剪影、盘坐女性、简化五官、大片纯黑服装；人物姿态直接而静止，依靠白色脸部和黑色轮廓形成克制的回忆录漫画感。",
+      "ref_image": "images/individual/FA/FA-031.webp"
+    },
+    {
+      "number": 32,
+      "code": "FA-032",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Loose French Improvised Ink",
+      "author": "Joann Sfar",
+      "traits_zh": "松散即兴法式墨线、轻微抖动与手绘停顿笔触、少量暖色水彩晕染点缀、俏皮略带怪诞的插画张力。",
+      "ref_image": "images/individual/FA/FA-032.webp"
+    },
+    {
+      "number": 33,
+      "code": "FA-033",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Minimal Newspaper Comic",
+      "author": "Charles M. Schulz",
+      "traits_zh": "极简报纸漫画线、圆头小人物、低动作高人格、细微表情。",
+      "ref_image": "images/individual/FA/FA-033.webp"
+    },
+    {
+      "number": 34,
+      "code": "FA-034",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Elastic Sunday Strip",
+      "author": "Bill Watterson",
+      "traits_zh": "松散弹性墨线、夸张儿童表情、强肢体动作、少量透明水彩；保留明显手绘笔压、停顿与轻微不齐整感，让轮廓产生真实纸上绘制的节奏；上色保留透明叠染、柔软边缘和纸纹，允许轻微颜色不均与留白。",
+      "ref_image": "images/individual/FA/FA-034.webp"
+    },
+    {
+      "number": 35,
+      "code": "FA-035",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Bold Pop Satire Cartoon",
+      "author": "Matt Groening",
+      "traits_zh": "粗黑轮廓、圆凸大眼、扁平人物、极少阴影、成人讽刺；以醒目外轮廓和大形组织人物，五官少而有力，动作通过肩胯与手脚方向直接传达；配色使用少量高纯度撞色和平涂，让人物剪影和服装保持强图形对比。",
+      "ref_image": "images/individual/FA/FA-035.webp"
+    },
+    {
+      "number": 36,
+      "code": "FB-001",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Loose Ink-and-Wash Storybook",
+      "author": "Quentin Blake",
+      "traits_zh": "抖动墨线、松散水彩、四肢夸张、动作极灵、快速速写感。",
+      "ref_image": "images/individual/FB/FB-001.webp"
+    },
+    {
+      "number": 37,
+      "code": "FB-002",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Nordic Fine-Line Whimsy",
+      "author": "Tove Jansson",
+      "traits_zh": "北欧墨线、细密但轻盈、奇异人物、温柔孤独、大留白。",
+      "ref_image": "images/individual/FB/FB-002.webp"
+    },
+    {
+      "number": 38,
+      "code": "FB-003",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Busy Anthropomorphic Everyday World",
+      "author": "Richard Scarry",
+      "traits_zh": "拟人动物社会、职业角色、圆润轮廓、丰富生活动作。",
+      "ref_image": "images/individual/FB/FB-003.webp"
+    },
+    {
+      "number": 39,
+      "code": "FB-004",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Warm Vintage Line-and-Wash",
+      "author": "Arnold Lobel",
+      "traits_zh": "古典细线、水彩旧书感、安静角色、温暖生活气息。",
+      "ref_image": "images/individual/FB/FB-004.webp"
+    },
+    {
+      "number": 40,
+      "code": "FB-005",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Crosshatched Wild Storybook",
+      "author": "Maurice Sendak",
+      "traits_zh": "细线排线、怪物造型、童话荒诞、毛茸茸纹理。",
+      "ref_image": "images/individual/FB/FB-005.webp"
+    },
+    {
+      "number": 41,
+      "code": "FB-006",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Bendy Absurd Storybook",
+      "author": "Dr. Seuss",
+      "traits_zh": "极端比例、弯曲结构、怪生物、流动线条、疯狂想象。",
+      "ref_image": "images/individual/FB/FB-006.webp"
+    },
+    {
+      "number": 42,
+      "code": "FB-007",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Naturalist Watercolor Animal Storybook",
+      "author": "Beatrix Potter",
+      "traits_zh": "精细水彩、自然主义动物、古典绘本、柔和纸张感。",
+      "ref_image": "images/individual/FB/FB-007.webp"
+    },
+    {
+      "number": 43,
+      "code": "FB-008",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Classic Pen-and-Light-Wash Storybook",
+      "author": "E. H. Shepard",
+      "traits_zh": "钢笔速写、淡水彩、古典角色、优雅而轻松。",
+      "ref_image": "images/individual/FB/FB-008.webp"
+    },
+    {
+      "number": 44,
+      "code": "FB-009",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "British Avant-Garde Dip Pen & Watercolor Picture Book",
+      "author": "英国独立先锋绘本水彩钢笔 / Satoshi Kitamura",
+      "traits_zh": "英国独立先锋绘本水彩钢笔插画（非低幼甜美卡通，无腮红，无眼神高光），极细且锋利的玻璃蘸水笔黑墨勾线，带有生涩的手绘抖动、锐利折角与局部细密交叉排线阴影（cross-hatching），通透浓郁的手工水彩罩染，明显粗糙水彩纸肌理，受保罗·克利启发的扁平几何化折角造型，古怪冷幽默的荒诞感，夸张倾斜的广角畸变透视，四周不规则留白。",
+      "ref_image": "images/individual/FB/FB-009.webp"
+    },
+    {
+      "number": 45,
+      "code": "FB-010",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Minimal Poetic Picturebook Doodle",
+      "author": "Oliver Jeffers",
+      "traits_zh": "极简人物、手写感、松散涂色、诗意荒诞；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FB/FB-010.webp"
+    },
+    {
+      "number": 46,
+      "code": "FB-011",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Bold Geometric Picturebook",
+      "author": "Chris Haughton",
+      "traits_zh": "几何块面、极简轮廓、高饱和色、强剪影；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；配色使用少量高纯度撞色和平涂，让人物剪影和服装保持强图形对比。",
+      "ref_image": "images/individual/FB/FB-011.webp"
+    },
+    {
+      "number": 47,
+      "code": "FB-012",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Muted Deadpan Picturebook",
+      "author": "Jon Klassen",
+      "traits_zh": "极简动物、半闭眼、低饱和、Deadpan 冷幽默；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；配色控制在柔和低刺激色域，用少量点色区分层次，背景保持轻和干净。",
+      "ref_image": "images/individual/FB/FB-012.webp"
+    },
+    {
+      "number": 48,
+      "code": "FB-013",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Folk-Line Decorative Storybook",
+      "author": "Carson Ellis",
+      "traits_zh": "民俗线描、复古配色、植物纹样、奇异群像；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FB/FB-013.webp"
+    },
+    {
+      "number": 49,
+      "code": "FB-014",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Dreamlike Surreal Storybook",
+      "author": "Shaun Tan",
+      "traits_zh": "柔和手绘笔触、轻微超现实人物、低饱和梦境配色、安静叙事气质；人物轮廓简洁清楚，比例略诗意变形，表情克制偏沉静，留出白底与空间感，避免过于指向单一作者的独特怪脸机制。",
+      "ref_image": "images/individual/FB/FB-014.webp"
+    },
+    {
+      "number": 50,
+      "code": "FB-015",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Layered Vintage Storybook Collage",
+      "author": "Lane Smith",
+      "traits_zh": "分层拼贴质感、复古纸张肌理、手工剪贴与印刷颗粒感并存；人物由大形与贴纸般色块构成，造型怪趣但易读，配色温暖克制，强调材料感与旧书气息，避免复现某个固定童书角色。",
+      "ref_image": "images/individual/FB/FB-015.webp"
+    },
+    {
+      "number": 51,
+      "code": "FB-016",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Expressive Character Sketch Cartoon",
+      "author": "Peter de Sève",
+      "traits_zh": "速写式手绘线条、夸张但亲切的人物表演、清楚外轮廓与鲜明性格；脸部结构简化，眉眼嘴主导情绪，动作有动画草图般弹性和节奏，适合做高人格角色，避免过度逼近具体作者角色设计。",
+      "ref_image": "images/individual/FB/FB-016.webp"
+    },
+    {
+      "number": 52,
+      "code": "FB-017",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Dreamlike Clean-Line Sci-Fi Figure",
+      "author": "Jean Giraud / Moebius",
+      "traits_zh": "干净细线、轻科技感人物、简洁未来服装与梦境般留白；线条清晰克制，配色偏浅淡蓝灰或柔和中性色，人物修长、姿态安静，强调现代科幻插图气质而非某个具体世界观。",
+      "ref_image": "images/individual/FB/FB-017.webp"
+    },
+    {
+      "number": 53,
+      "code": "FB-018",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "European Clear-Line Adventure Figure",
+      "author": "Hergé",
+      "traits_zh": "欧洲清线漫画语言、整洁闭合轮廓、平涂配色、人物可读性极高；造型简洁、动作明确，脸部结构控制在少量特征之内，带轻冒险叙事感，避免直接滑向某个经典固定角色。",
+      "ref_image": "images/individual/FB/FB-018.webp"
+    },
+    {
+      "number": 54,
+      "code": "FB-019",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Geometric European Clear-Line Figure",
+      "author": "Joost Swarte",
+      "traits_zh": "几何化清线人物、现代主义图形秩序、简洁建筑感服装与姿态；以圆方弧线组织角色，平涂色块干净，表情直接而克制，整体更偏欧洲平面设计人物感，避免过强的单一作者指纹。",
+      "ref_image": "images/individual/FB/FB-019.webp"
+    },
+    {
+      "number": 55,
+      "code": "FC-001",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Chaotic Color Doodle Crowd",
+      "author": "Jon Burgerman",
+      "traits_zh": "",
+      "ref_image": "images/individual/FC/FC-001.webp"
+    },
+    {
+      "number": 56,
+      "code": "FC-002",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Pop Magazine Doodle Overlay",
+      "author": "Hattie Stewart",
+      "traits_zh": "卡通嘴眼、杂志涂鸦覆盖、Pop 色彩、朋克恶搞；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；配色使用少量高纯度撞色和平涂，让人物剪影和服装保持强图形对比。",
+      "ref_image": "images/individual/FC/FC-002.webp"
+    },
+    {
+      "number": 57,
+      "code": "FC-003",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Retro Geometric City Cartoon",
+      "author": "Andy Rementer",
+      "traits_zh": "几何人物、复古城市、高饱和平涂、70s–80s 商业卡通感；人物以圆、方、弧线等大形构成，五官图标化，比例强调图形辨识而非写实解剖；配色使用少量高纯度撞色和平涂，让人物剪影和服装保持强图形对比。",
+      "ref_image": "images/individual/FC/FC-003.webp"
+    },
+    {
+      "number": 58,
+      "code": "FC-004",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Minimal Bold-Color Fashion Geometry",
+      "author": "Olimpia Zagnoli",
+      "traits_zh": "极简几何、大块高饱和色、女性时尚人物；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；配色使用少量高纯度撞色和平涂，让人物剪影和服装保持强图形对比。",
+      "ref_image": "images/individual/FC/FC-004.webp"
+    },
+    {
+      "number": 59,
+      "code": "FC-005",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "High-Contrast Negative-Space Figure",
+      "author": "Malika Favre",
+      "traits_zh": "极简剪影、正负形、高对比色、强视觉切割；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；主要依靠黑白关系和大面积留白塑形，表情集中在眼神、眉形与嘴形变化。",
+      "ref_image": "images/individual/FC/FC-005.webp"
+    },
+    {
+      "number": 60,
+      "code": "FC-006",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Negative-Space Visual-Pun Graphic",
+      "author": "Noma Bar",
+      "traits_zh": "负空间、双重图像、极少颜色、视觉双关；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FC/FC-006.webp"
+    },
+    {
+      "number": 61,
+      "code": "FC-007",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Midcentury Geometric Fairytale",
+      "author": "Mary Blair",
+      "traits_zh": "几何童话、现代主义色块、夸张比例、明快配色。",
+      "ref_image": "images/individual/FC/FC-007.webp"
+    },
+    {
+      "number": 62,
+      "code": "FC-008",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Ultra-Geometric Nature Character",
+      "author": "Charley Harper",
+      "traits_zh": "极端几何化动物与人物、Flat Shape、装饰性强。",
+      "ref_image": "images/individual/FC/FC-008.webp"
+    },
+    {
+      "number": 63,
+      "code": "FC-009",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Rough Cut-Paper Modernist Graphic",
+      "author": "Saul Bass",
+      "traits_zh": "剪纸般粗粝几何形、强符号、极少元素。",
+      "ref_image": "images/individual/FC/FC-009.webp"
+    },
+    {
+      "number": 64,
+      "code": "FC-010",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Playful Modernist Collage Character",
+      "author": "Paul Rand",
+      "traits_zh": "拼贴、玩具式图形、几何人物、现代主义幽默。",
+      "ref_image": "images/individual/FC/FC-010.webp"
+    },
+    {
+      "number": 65,
+      "code": "FC-011",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Retro Pop Editorial Figure",
+      "author": "Milton Glaser",
+      "traits_zh": "复古社论、强轮廓、波普色彩、海报化人物。",
+      "ref_image": "images/individual/FC/FC-011.webp"
+    },
+    {
+      "number": 66,
+      "code": "FC-012",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Bold Retro Advertising Cartoon",
+      "author": "Seymour Chwast",
+      "traits_zh": "粗线、复古广告、怪趣人物、Push Pin 气质。",
+      "ref_image": "images/individual/FC/FC-012.webp"
+    },
+    {
+      "number": 67,
+      "code": "FC-013",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Decorative Retro Commercial Illustration",
+      "author": "Push Pin Studios",
+      "traits_zh": "复古商业插画、装饰线条、怪人物、印刷感。",
+      "ref_image": "images/individual/FC/FC-013.webp"
+    },
+    {
+      "number": 68,
+      "code": "FC-014",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Freeform Cut-Paper Figure",
+      "author": "Henri Matisse cut-outs",
+      "traits_zh": "剪纸色块、自由人体、极简轮廓、大面积纯色。",
+      "ref_image": "images/individual/FC/FC-014.webp"
+    },
+    {
+      "number": 69,
+      "code": "FC-015",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Poetic Single-Line Figure",
+      "author": "Jean Cocteau line drawing",
+      "traits_zh": "单线脸、不断笔、极少细节、优雅诗性。",
+      "ref_image": "images/individual/FC/FC-015.webp"
+    },
+    {
+      "number": 70,
+      "code": "FC-016",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Abstract Continuous-Line Figure",
+      "author": "Pablo Picasso line drawings",
+      "traits_zh": "连续线、抽象人体、几何变形、符号化。",
+      "ref_image": "images/individual/FC/FC-016.webp"
+    },
+    {
+      "number": 71,
+      "code": "FC-017",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Bold Kinetic Street-Pictogram",
+      "author": "Keith Haring",
+      "traits_zh": "粗黑连续轮廓、动态小人、高动作、街头图腾。",
+      "ref_image": "images/individual/FC/FC-017.webp"
+    },
+    {
+      "number": 72,
+      "code": "FC-018",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Raw Symbolic Graffiti Figure",
+      "author": "Jean-Michel Basquiat",
+      "traits_zh": "原始涂鸦、皇冠与符号、文字碎片、爆裂能量。",
+      "ref_image": "images/individual/FC/FC-018.webp"
+    },
+    {
+      "number": 73,
+      "code": "FC-019",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Punk Ink-and-Text Editorial",
+      "author": "Raymond Pettibon",
+      "traits_zh": "黑墨速写、朋克线稿、文字并置、粗粝社论；保留明显手绘笔压、停顿与轻微不齐整感，让轮廓产生真实纸上绘制的节奏；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FC/FC-019.webp"
+    },
+    {
+      "number": 74,
+      "code": "FC-020",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Grotesque Classical-Comic Portrait",
+      "author": "George Condo drawing",
+      "traits_zh": "扭曲五官、怪表情、古典人物与漫画混合；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FC/FC-020.webp"
+    },
+    {
+      "number": 75,
+      "code": "FC-021",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Flat Belle-Époque Poster Figure",
+      "author": "Henri de Toulouse-Lautrec",
+      "traits_zh": "海报式人物、简化轮廓、平面色块、都市生活。",
+      "ref_image": "images/individual/FC/FC-021.webp"
+    },
+    {
+      "number": 76,
+      "code": "FC-022",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Angular Expressive Figure Line",
+      "author": "Egon Schiele drawing",
+      "traits_zh": "断裂敏感线条、细瘦人体、扭曲姿态、强情绪。",
+      "ref_image": "images/individual/FC/FC-022.webp"
+    },
+    {
+      "number": 77,
+      "code": "FC-023",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Raw Art-Brut Figure",
+      "author": "Jean Dubuffet",
+      "traits_zh": "Art Brut、粗糙线、人形符号、儿童式反精致。",
+      "ref_image": "images/individual/FC/FC-023.webp"
+    },
+    {
+      "number": 78,
+      "code": "FC-024",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Poetic Geometric Symbol Figure",
+      "author": "Paul Klee",
+      "traits_zh": "细线几何、童真符号、诗意色块、抽象人物。",
+      "ref_image": "images/individual/FC/FC-024.webp"
+    },
+    {
+      "number": 79,
+      "code": "FC-025",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Biomorphic Symbolic Character",
+      "author": "Joan Miró",
+      "traits_zh": "生物符号、原始线条、红蓝黄点色、自由空间。",
+      "ref_image": "images/individual/FC/FC-025.webp"
+    },
+    {
+      "number": 80,
+      "code": "FC-026",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Fluid Single-Line Motion Figure",
+      "author": "Alexander Calder drawings",
+      "traits_zh": "单线人物、流畅连续线、极简动态。",
+      "ref_image": "images/individual/FC/FC-026.webp"
+    },
+    {
+      "number": 81,
+      "code": "FC-027",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Cinematic Grainy Flat-Shape Illustration",
+      "author": "Tom Haugomat",
+      "traits_zh": "电影感极简色块、颗粒、强光影、远近层次；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；保留纸纹、颗粒、套印或手工媒介的不完美，强化独立出版物的触感。",
+      "ref_image": "images/individual/FC/FC-027.webp"
+    },
+    {
+      "number": 82,
+      "code": "FC-028",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Retro Silkscreen Geometric Figure",
+      "author": "Blexbolex",
+      "traits_zh": "复古丝网印刷、厚重几何色层、旧书颗粒；人物以圆、方、弧线等大形构成，五官图标化，比例强调图形辨识而非写实解剖；保留纸纹、颗粒、套印或手工媒介的不完美，强化独立出版物的触感。",
+      "ref_image": "images/individual/FC/FC-028.webp"
+    },
+    {
+      "number": 83,
+      "code": "FD-001",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Dynamic East-Asian Ink Editorial",
+      "author": "Yuko Shimizu",
+      "traits_zh": "流动墨线、东方笔意、强动作、现代 Editorial；保留明显手绘笔压、停顿与轻微不齐整感，让轮廓产生真实纸上绘制的节奏；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FD/FD-001.webp"
+    },
+    {
+      "number": 84,
+      "code": "FD-002",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Quiet Low-Saturation Japanese Editorial",
+      "author": "Tatsuro Kiuchi",
+      "traits_zh": "安静平面人物、低饱和、留白、日系现代社论；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；配色控制在柔和低刺激色域，用少量点色区分层次，背景保持轻和干净。",
+      "ref_image": "images/individual/FD/FD-002.webp"
+    },
+    {
+      "number": 85,
+      "code": "FD-003",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Minimal Fashion Line Figure",
+      "author": "Yu Nagaba",
+      "traits_zh": "极简黑线、时尚人物、无阴影、大白底；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；人物姿态松弛自然，服装靠清楚剪影体现时尚感，避免模板化甜美脸。",
+      "ref_image": "images/individual/FD/FD-003.webp"
+    },
+    {
+      "number": 86,
+      "code": "FD-004",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Cool Minimal Black-and-White Figure",
+      "author": "Noritake",
+      "traits_zh": "黑白线稿、极简脸、无表情、清冷日常；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；主要依靠黑白关系和大面积留白塑形，表情集中在眼神、眉形与嘴形变化。",
+      "ref_image": "images/individual/FD/FD-004.webp"
+    },
+    {
+      "number": 87,
+      "code": "FD-005",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Showa Retro Commercial Cartoon",
+      "author": "Ryohei Yanagihara",
+      "traits_zh": "昭和商业插画、圆润人物、明快复古色。",
+      "ref_image": "images/individual/FD/FD-005.webp"
+    },
+    {
+      "number": 88,
+      "code": "FD-006",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Airy Transparent Watercolor Figure",
+      "author": "Chihiro Iwasaki",
+      "traits_zh": "极轻透明水彩、柔和人物、湿边晕染、大量白纸。",
+      "ref_image": "images/individual/FD/FD-006.webp"
+    },
+    {
+      "number": 89,
+      "code": "FD-007",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Showa Everyday Family Comic",
+      "author": "Machiko Hasegawa",
+      "traits_zh": "昭和家庭漫画、简洁线条、日常观察。",
+      "ref_image": "images/individual/FD/FD-007.webp"
+    },
+    {
+      "number": 90,
+      "code": "FD-008",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Folklore Monster Ink Cartoon",
+      "author": "Shigeru Mizuki",
+      "traits_zh": "朴拙漫画线、民俗怪谈、妖怪造型、黑白纹理。",
+      "ref_image": "images/individual/FD/FD-008.webp"
+    },
+    {
+      "number": 91,
+      "code": "FD-009",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Classic Rounded Manga Character",
+      "author": "Osamu Tezuka",
+      "traits_zh": "圆润漫画轮廓、清楚表演、大眼、强动作可读性。",
+      "ref_image": "images/individual/FD/FD-009.webp"
+    },
+    {
+      "number": 92,
+      "code": "FD-010",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Rebellious Big-Head Deadpan Figure",
+      "author": "Yoshitomo Nara",
+      "traits_zh": "大头冷脸、叛逆眼神、极少背景、怪可爱；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FD/FD-010.webp"
+    },
+    {
+      "number": 93,
+      "code": "FD-011",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "80s Clean-Line Urban Pop Girl",
+      "author": "Hisashi Eguchi",
+      "traits_zh": "清线都市少女、80s 时尚、大块留白、Pop 色；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；配色使用少量高纯度撞色和平涂，让人物剪影和服装保持强图形对比。",
+      "ref_image": "images/individual/FD/FD-011.webp"
+    },
+    {
+      "number": 94,
+      "code": "FD-012",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Ornate Strange Botanical Ink",
+      "author": "Yuko Higuchi",
+      "traits_zh": "精密钢笔、奇异动植物、古典怪萌、细节密集；保留明显手绘笔压、停顿与轻微不齐整感，让轮廓产生真实纸上绘制的节奏；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FD/FD-012.webp"
+    },
+    {
+      "number": 95,
+      "code": "FD-013",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Fashion Diary Sketch Girl",
+      "author": "きくちあつこ",
+      "traits_zh": "纸上手绘笔压与不齐整线条节奏、现代生活手账速写风、利落平面剪影与自然松弛造型、低饱和轻盈色彩点缀。",
+      "ref_image": "images/individual/FD/FD-013.webp"
+    },
+    {
+      "number": 96,
+      "code": "FD-014",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Loose Deadpan Everyday Sketch",
+      "author": "しまだなな",
+      "traits_zh": "脱力人物、松散线条、生活吐槽；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FD/FD-014.webp"
+    },
+    {
+      "number": 97,
+      "code": "FD-015",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Yuru-Surreal Minimal Everyday Cartoon",
+      "author": "のなか海",
+      "traits_zh": "ゆるシュール、极简人物、反逻辑日常；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FD/FD-015.webp"
+    },
+    {
+      "number": 98,
+      "code": "FD-016",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Notebook Lifestyle Doodle",
+      "author": "tomatomayu",
+      "traits_zh": "手帐式小人物、小物罗列、文字注记、生活记录；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FD/FD-016.webp"
+    },
+    {
+      "number": 99,
+      "code": "FD-017",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Cute Essay-Manga Everyday",
+      "author": "鈴芽とろ",
+      "traits_zh": "可爱 Essay Manga、生活与职场小剧场；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FD/FD-017.webp"
+    },
+    {
+      "number": 100,
+      "code": "FD-018",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Rough Gag-Manga Reaction",
+      "author": "うめじろう",
+      "traits_zh": "粗糙搞笑漫画、强 reaction、夸张情绪；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FD/FD-018.webp"
+    },
+    {
+      "number": 101,
+      "code": "FD-019",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Clean Young-Lifestyle Manga Line",
+      "author": "ASUMINA",
+      "traits_zh": "清秀线稿、年轻女性、轻宅生活感；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；人物姿态松弛自然，服装靠清楚剪影体现时尚感，避免模板化甜美脸。",
+      "ref_image": "images/individual/FD/FD-019.webp"
+    },
+    {
+      "number": 102,
+      "code": "FD-020",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Friendly Girl-Diary Cartoon",
+      "author": "モチダちひろ",
+      "traits_zh": "女生日常博客漫画、简单可亲、生活感；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；人物姿态松弛自然，服装靠清楚剪影体现时尚感，避免模板化甜美脸。",
+      "ref_image": "images/individual/FD/FD-020.webp"
+    },
+    {
+      "number": 103,
+      "code": "FD-021",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Minimal Absurd Short-Gag Cartoon",
+      "author": "YAGI",
+      "traits_zh": "荒诞短漫画、冷笑话、极简小人物；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FD/FD-021.webp"
+    },
+    {
+      "number": 104,
+      "code": "FD-022",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Warm Slightly-Strange Everyday Line",
+      "author": "むらたさき",
+      "traits_zh": "温暖线条、轻怪角色、小众生活气质；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FD/FD-022.webp"
+    },
+    {
+      "number": 105,
+      "code": "FD-023",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Fast Family-Essay Sketch",
+      "author": "よこみねさやか",
+      "traits_zh": "家庭 Essay、快速线稿、日常观察；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FD/FD-023.webp"
+    },
+    {
+      "number": 106,
+      "code": "FD-024",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Minimal Quirky Motion Character",
+      "author": "おべとも",
+      "traits_zh": "极简古怪人物、图形化、短动画式节奏；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FD/FD-024.webp"
+    },
+    {
+      "number": 107,
+      "code": "FD-025",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Elegant Sparse-Line Girl",
+      "author": "そとこ / Sotoko",
+      "traits_zh": "极少极轻钢笔线条、修长克制造型比例、利落平面剪影对比、大面积呼吸感留白空间、优雅空灵的现代日系审美。",
+      "ref_image": "images/individual/FD/FD-025.webp"
+    },
+    {
+      "number": 108,
+      "code": "FD-026",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Delicate Emotional Female Line",
+      "author": "yasuna",
+      "traits_zh": "纤细人物线稿、女性情绪、长线条发丝；线条轻细并保留呼吸感，人物比例偏修长，眉眼与嘴角的小变化承担主要表情；人物姿态松弛自然，服装靠清楚剪影体现时尚感，避免模板化甜美脸。",
+      "ref_image": "images/individual/FD/FD-026.webp"
+    },
+    {
+      "number": 109,
+      "code": "FD-027",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Pop-Culture Minimal Figure",
+      "author": "オガワナツミ",
+      "traits_zh": "简化人物、Pop Culture、年轻轻时尚；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；配色使用少量高纯度撞色和平涂，让人物剪影和服装保持强图形对比。",
+      "ref_image": "images/individual/FD/FD-027.webp"
+    },
+    {
+      "number": 110,
+      "code": "FD-028",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Modern Editorial Female Line",
+      "author": "Mira Lou",
+      "traits_zh": "现代都市插画线稿、利落流畅钢笔线条、克制几何剪影、大面积呼吸感留白、优雅独立的现代视觉语言。",
+      "ref_image": "images/individual/FD/FD-028.webp"
+    },
+    {
+      "number": 111,
+      "code": "FD-029",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Soft Magazine Line-and-Wash",
+      "author": "ソウノナホ",
+      "traits_zh": "细线 + 淡水彩、生活方式、日系杂志感；线条轻细并保留呼吸感，人物比例偏修长，眉眼与嘴角的小变化承担主要表情；上色保留透明叠染、柔软边缘和纸纹，允许轻微颜色不均与留白。",
+      "ref_image": "images/individual/FD/FD-029.webp"
+    },
+    {
+      "number": 112,
+      "code": "FD-030",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Minimal Daily-Life Girl Line",
+      "author": "Appy",
+      "traits_zh": "极简女生日常、细线、低干扰构图；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；人物姿态松弛自然，服装靠清楚剪影体现时尚感，避免模板化甜美脸。",
+      "ref_image": "images/individual/FD/FD-030.webp"
+    },
+    {
+      "number": 113,
+      "code": "FD-031",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Transparent Watercolor Magazine Figure",
+      "author": "reism・i",
+      "traits_zh": "简线人物、透明水彩、干净女性杂志感；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；上色保留透明叠染、柔软边缘和纸纹，允许轻微颜色不均与留白。",
+      "ref_image": "images/individual/FD/FD-031.webp"
+    },
+    {
+      "number": 114,
+      "code": "FD-032",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Playful Marker Fairytale Character",
+      "author": "北澤平祐",
+      "traits_zh": "彩色马克笔、奇想小物、轻童话人物；以醒目外轮廓和大形组织人物，五官少而有力，动作通过肩胯与手脚方向直接传达；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FD/FD-032.webp"
+    },
+    {
+      "number": 115,
+      "code": "FD-033",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Loose Pop Advertising Girl",
+      "author": "白根ゆたんぽ",
+      "traits_zh": "现代广告波普风、极简图形化几何造型、高纯度平面撞色平涂、强对比剪影轮廓、幽默夸张的造型张力。",
+      "ref_image": "images/individual/FD/FD-033.webp"
+    },
+    {
+      "number": 116,
+      "code": "FD-034",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Transparent Emotional Youth Illustration",
+      "author": "藍にいな / Ai Niina",
+      "traits_zh": "青春情绪、透明色、MV 感、线条流动；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；上色保留透明叠染、柔软边缘和纸纹，允许轻微颜色不均与留白。",
+      "ref_image": "images/individual/FD/FD-034.webp"
+    },
+    {
+      "number": 117,
+      "code": "FD-035",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Warm Lifestyle Magazine Figure",
+      "author": "山中玲奈",
+      "traits_zh": "温暖人物、轻线稿、生活杂志氛围；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；保留纸纹、颗粒、套印或手工媒介的不完美，强化独立出版物的触感。",
+      "ref_image": "images/individual/FD/FD-035.webp"
+    },
+    {
+      "number": 118,
+      "code": "FD-036",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Soft Empathy Social Comic",
+      "author": "はまふぐ",
+      "traits_zh": "柔软人物、共感型短漫画、社交媒体情绪；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；配色控制在柔和低刺激色域，用少量点色区分层次，背景保持轻和干净。",
+      "ref_image": "images/individual/FD/FD-036.webp"
+    },
+    {
+      "number": 119,
+      "code": "FD-037",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "High-Saturation Gen-Z Fashion Girl",
+      "author": "Nah",
+      "traits_zh": "高饱和度潮流波普平面插画、Z世代图形化色块、利落硬边轮廓线、纯色大块平涂与强烈色相对比。",
+      "ref_image": "images/individual/FD/FD-037.webp"
+    },
+    {
+      "number": 120,
+      "code": "FD-038",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Soft Dreamy Animated Illustration",
+      "author": "misato.",
+      "traits_zh": "柔和幻想、轻动画感、梦境人物；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；配色控制在柔和低刺激色域，用少量点色区分层次，背景保持轻和干净。",
+      "ref_image": "images/individual/FD/FD-038.webp"
+    },
+    {
+      "number": 121,
+      "code": "FD-039",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Pastel Yami-Kawaii Girly",
+      "author": "min²",
+      "traits_zh": "Pastel Girly、梦幻、Yami-kawaii、低对比；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；人物姿态松弛自然，服装靠清楚剪影体现时尚感，避免模板化甜美脸。",
+      "ref_image": "images/individual/FD/FD-039.webp"
+    },
+    {
+      "number": 122,
+      "code": "FD-040",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Tokyo Street Graphic Girl",
+      "author": "A.YAMI",
+      "traits_zh": "现代日系图形插画、利落几何色块拼接、清晰剪影节奏、潮流冷暖撞色平涂、极简平面装饰感。",
+      "ref_image": "images/individual/FD/FD-040.webp"
+    },
+    {
+      "number": 123,
+      "code": "FD-041",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Mystic Fashion Character Graphic",
+      "author": "めめんち",
+      "traits_zh": "神秘冷艳的暗调与荧光高对比色彩、利落锐利的图形化剪影、平涂色块与细黑轮廓线融合、时尚平面张力。",
+      "ref_image": "images/individual/FD/FD-041.webp"
+    },
+    {
+      "number": 124,
+      "code": "FE-001",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Gentle Nature Dreambook Illustration",
+      "author": "卤猫",
+      "traits_zh": "温柔手绘、人与自然、植物动物、梦境色彩；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FE/FE-001.webp"
+    },
+    {
+      "number": 125,
+      "code": "FE-002",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Minimal Black-White Visual-Pun Cartoon",
+      "author": "Tango / 高幼军",
+      "traits_zh": "黑白极简、视觉双关、几笔成梗、无对白冷幽默；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；主要依靠黑白关系和大面积留白塑形，表情集中在眼神、眉形与嘴形变化。",
+      "ref_image": "images/individual/FE/FE-002.webp"
+    },
+    {
+      "number": 126,
+      "code": "FE-003",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Elongated New-Chinese Minimal Figure",
+      "author": "呼葱觅蒜",
+      "traits_zh": "修长人物、无脸或弱五官、新中式、古典生活；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FE/FE-003.webp"
+    },
+    {
+      "number": 127,
+      "code": "FE-004",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Dense East-Asian Fantasy Editorial",
+      "author": "Victo Ngai / 倪传婧",
+      "traits_zh": "高密度东方构图、丰富线条、奇幻 Editorial；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FE/FE-004.webp"
+    },
+    {
+      "number": 128,
+      "code": "FE-005",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Seasonal Travel Watercolor Diary",
+      "author": "Oamul Lu",
+      "traits_zh": "柔和水彩、季节与旅行、自然、治愈留白；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；上色保留透明叠染、柔软边缘和纸纹，允许轻微颜色不均与留白。",
+      "ref_image": "images/individual/FE/FE-005.webp"
+    },
+    {
+      "number": 129,
+      "code": "FE-006",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Blue-Orange Grainy Chinese Editorial",
+      "author": "吴和平 Luo",
+      "traits_zh": "蓝橙撞色、颗粒色块、中国现代社论；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FE/FE-006.webp"
+    },
+    {
+      "number": 130,
+      "code": "FE-007",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Cinematic Saturated Story Illustration",
+      "author": "方块阿兽",
+      "traits_zh": "强色彩、电影感场景、故事性人物；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FE/FE-007.webp"
+    },
+    {
+      "number": 131,
+      "code": "FE-008",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Modern New-Guofeng Flat-Line Illustration",
+      "author": "特浓 TN",
+      "traits_zh": "新国风、流畅线条、黄橙蓝绿、传统元素现代化；人物以圆、方、弧线等大形构成，五官图标化，比例强调图形辨识而非写实解剖；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FE/FE-008.webp"
+    },
+    {
+      "number": 132,
+      "code": "FE-009",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Decorative Guochao Character Illustration",
+      "author": "奇舫社",
+      "traits_zh": "国潮商业插画、人物 + 建筑 + 装饰纹样；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FE/FE-009.webp"
+    },
+    {
+      "number": 133,
+      "code": "FE-010",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Ornate Flowing Eastern Fantasy Figure",
+      "author": "唐意 TY",
+      "traits_zh": "飘逸人物、东方幻想、蓝绿橙红、装饰性强；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FE/FE-010.webp"
+    },
+    {
+      "number": 134,
+      "code": "FE-011",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Soft Chinese Watercolor Atmosphere",
+      "author": "CAA 陈思佚",
+      "traits_zh": "柔和水彩、中国元素、朦胧光线；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；上色保留透明叠染、柔软边缘和纸纹，允许轻微颜色不均与留白。",
+      "ref_image": "images/individual/FE/FE-011.webp"
+    },
+    {
+      "number": 135,
+      "code": "FE-012",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Contemporary Chinese Cultural Editorial",
+      "author": "李旻",
+      "traits_zh": "传统文化现代编辑化、干净构图、当代中国气质；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FE/FE-012.webp"
+    },
+    {
+      "number": 136,
+      "code": "FE-013",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Freehand Ink-Wash Ancient Figure",
+      "author": "伊吹五月",
+      "traits_zh": "写意水墨枯笔飞白、透明水色叠染与宣纸晕染肌理、大开大合的潇洒运笔气韵、大面积空灵留白布局。",
+      "ref_image": "images/individual/FE/FE-013.webp"
+    },
+    {
+      "number": 137,
+      "code": "FE-014",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Wild Ink Eastern Weirdness",
+      "author": "早稻 ZAODAO",
+      "traits_zh": "野生墨线、水墨怪人、东方妖异、极强作者手感；保留明显手绘笔压、停顿与轻微不齐整感，让轮廓产生真实纸上绘制的节奏；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FE/FE-014.webp"
+    },
+    {
+      "number": 138,
+      "code": "FE-015",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Elegant Soft Ink Ancient Figure",
+      "author": "眠狼",
+      "traits_zh": "清雅水墨、古风人物、柔和情绪；保留明显手绘笔压、停顿与轻微不齐整感，让轮廓产生真实纸上绘制的节奏；配色控制在柔和低刺激色域，用少量点色区分层次，背景保持轻和干净。",
+      "ref_image": "images/individual/FE/FE-015.webp"
+    },
+    {
+      "number": 139,
+      "code": "FE-016",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Refined Eastern Line-Art Character",
+      "author": "loli武士",
+      "traits_zh": "精致手绘线稿、东方人物、清雅漫画感；线条轻细并保留呼吸感，人物比例偏修长，眉眼与嘴角的小变化承担主要表情；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FE/FE-016.webp"
+    },
+    {
+      "number": 140,
+      "code": "FE-017",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Modern Eastern Fantasy Character",
+      "author": "古戈力",
+      "traits_zh": "新国风人物、东方奇幻、现代角色设计；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FE/FE-017.webp"
+    },
+    {
+      "number": 141,
+      "code": "FE-018",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Elegant Historical Manga Line",
+      "author": "夏达",
+      "traits_zh": "清雅漫画线稿、古风青年、细腻叙事；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；线条带书写性与留白意识，衣褶、发丝和姿势顺势流动，东方感来自形与节奏。",
+      "ref_image": "images/individual/FE/FE-018.webp"
+    },
+    {
+      "number": 142,
+      "code": "FE-019",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Ornate Dark-Fantasy Figure",
+      "author": "黑色禁药",
+      "traits_zh": "华丽人物、暗黑幻想、装饰细节、唯美系；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FE/FE-019.webp"
+    },
+    {
+      "number": 143,
+      "code": "FE-020",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Mythic Bestiary Ink Character",
+      "author": "杉泽",
+      "traits_zh": "山海经异兽、传统笔意、现代怪物设计；保留明显手绘笔压、停顿与轻微不齐整感，让轮廓产生真实纸上绘制的节奏；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FE/FE-020.webp"
+    },
+    {
+      "number": 144,
+      "code": "FE-021",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Blue-Gray Dream Narrative Figure",
+      "author": "Lost7",
+      "traits_zh": "蓝灰梦境、孤独人物、绘本叙事；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FE/FE-021.webp"
+    },
+    {
+      "number": 145,
+      "code": "FE-022",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Expressive Girl-Life Internet Comic",
+      "author": "牛轰轰",
+      "traits_zh": "女生生活漫画、夸张表情、网络吐槽；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FE/FE-022.webp"
+    },
+    {
+      "number": 146,
+      "code": "FE-023",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Minimal Youth Emotion Comic",
+      "author": "郭斯特",
+      "traits_zh": "极简青年日常、社交情绪、轻漫画；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FE/FE-023.webp"
+    },
+    {
+      "number": 147,
+      "code": "FE-024",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Poetic Urban Dreambook Illustration",
+      "author": "几米 / Jimmy Liao",
+      "traits_zh": "彩色手绘、诗意都市、童话超现实、孤独感；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FE/FE-024.webp"
+    },
+    {
+      "number": 148,
+      "code": "FE-025",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Minimal Adult Relationship Satire",
+      "author": "朱德庸",
+      "traits_zh": "极简成人漫画、都市男女、关系讽刺；脸部与服装主动做减法，依靠清楚轮廓、眼口和少量关键形状建立人物辨识度；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FE/FE-025.webp"
+    },
+    {
+      "number": 149,
+      "code": "FE-026",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Delicate Eastern Female Comic",
+      "author": "阿梗",
+      "traits_zh": "东方女性漫画、细腻线条、古典氛围；线条轻细并保留呼吸感，人物比例偏修长，眉眼与嘴角的小变化承担主要表情；人物姿态松弛自然，服装靠清楚剪影体现时尚感，避免模板化甜美脸。",
+      "ref_image": "images/individual/FE/FE-026.webp"
+    },
+    {
+      "number": 150,
+      "code": "FE-027",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Dreamy Youth Picturebook Color",
+      "author": "寂地",
+      "traits_zh": "绘本色彩、梦境、青春情绪、柔和人物；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；配色控制在柔和低刺激色域，用少量点色区分层次，背景保持轻和干净。",
+      "ref_image": "images/individual/FE/FE-027.webp"
+    },
+    {
+      "number": 151,
+      "code": "FE-028",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Internet Girl-Life Story Comic",
+      "author": "伟大的安妮",
+      "traits_zh": "网络少女漫画、清晰情绪、生活叙事；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；人物姿态松弛自然，服装靠清楚剪影体现时尚感，避免模板化甜美脸。",
+      "ref_image": "images/individual/FE/FE-028.webp"
+    },
+    {
+      "number": 152,
+      "code": "FE-029",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Fast-Paced Chinese Meme Comic",
+      "author": "使徒子",
+      "traits_zh": "中文互联网梗漫画、表情强、节奏快；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情偏冷脸、尴尬或突然夸张，姿态要有明确喜剧节奏，避免统一的可爱微笑。",
+      "ref_image": "images/individual/FE/FE-029.webp"
+    },
+    {
+      "number": 153,
+      "code": "FE-030",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Free-Line Urban Youth Comic",
+      "author": "Golo 高佬",
+      "traits_zh": "青春手绘、自由线条、城市青年；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FE/FE-030.webp"
+    },
+    {
+      "number": 154,
+      "code": "FE-031",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Contemporary Urban-Tech Character Illustration",
+      "author": "插画师卷耳",
+      "traits_zh": "当代商业人物、都市/科技、清晰平面语言；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。",
+      "ref_image": "images/individual/FE/FE-031.webp"
+    },
+    {
+      "number": 155,
+      "code": "FH-001",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Editorial Doodle",
+      "author": "Editorial Doodle / 社论涂鸦",
+      "traits_zh": "随手黑线、少量点色、人物 + 概念、白底。",
+      "ref_image": "images/individual/FH/FH-001.webp"
+    },
+    {
+      "number": 156,
+      "code": "FH-002",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Loose Ink",
+      "author": "Loose Ink / 松散墨线",
+      "traits_zh": "不稳定笔压、断续墨线、快速动作、即兴感。",
+      "ref_image": "images/individual/FH/FH-002.webp"
+    },
+    {
+      "number": 157,
+      "code": "FH-003",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Conceptual Line Drawing",
+      "author": "Conceptual Line Drawing / 概念线描",
+      "traits_zh": "极少线条、视觉隐喻、图形脑洞、留白。",
+      "ref_image": "images/individual/FH/FH-003.webp"
+    },
+    {
+      "number": 158,
+      "code": "FH-004",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Classic Magazine Single-Panel Cartoon",
+      "author": "New Yorker 单格社论漫画",
+      "traits_zh": "黑线、成人场景、冷脸人物、一个情境一个笑点。",
+      "ref_image": "images/individual/FH/FH-004.webp"
+    },
+    {
+      "number": 159,
+      "code": "FH-005",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "French Café Sketch",
+      "author": "法式 Café Sketch",
+      "traits_zh": "轻盈钢笔墨线速写、修长写意造型、透明水彩淡彩点染、大面积自然留白、松弛明快的都市速写感。",
+      "ref_image": "images/individual/FH/FH-005.webp"
+    },
+    {
+      "number": 160,
+      "code": "FH-006",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Japanese Deadpan Loose-Line Cartoon",
+      "author": "日系脱力线稿漫画",
+      "traits_zh": "极细线、松垮人体、无力表情、社畜/日常梗。",
+      "ref_image": "images/individual/FH/FH-006.webp"
+    },
+    {
+      "number": 161,
+      "code": "FH-007",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Japanese Notebook Doodle",
+      "author": "日系手帐 Doodle",
+      "traits_zh": "小人物、手写字、箭头、贴纸、小图标。",
+      "ref_image": "images/individual/FH/FH-007.webp"
+    },
+    {
+      "number": 162,
+      "code": "FH-008",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Japanese Magazine Essay Illustration",
+      "author": "日系杂志随笔插画",
+      "traits_zh": "细线、低饱和、穿搭、美食、轻生活场景。",
+      "ref_image": "images/individual/FH/FH-008.webp"
+    },
+    {
+      "number": 163,
+      "code": "FH-009",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Japanese Offbeat Four-Panel Cartoon",
+      "author": "日系脱线四格漫画风",
+      "traits_zh": "简单人体、突然夸张表情、短节奏反转。",
+      "ref_image": "images/individual/FH/FH-009.webp"
+    },
+    {
+      "number": 164,
+      "code": "FH-010",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Korean Lifestyle Doodle",
+      "author": "韩系 Lifestyle Doodle",
+      "traits_zh": "柔软细线、奶油色、年轻人物、Instagram 日常。",
+      "ref_image": "images/individual/FH/FH-010.webp"
+    },
+    {
+      "number": 165,
+      "code": "FH-011",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Korean Black-Line Red-Accent Editorial",
+      "author": "韩系黑线红点 Editorial",
+      "traits_zh": "黑白细线 + 红色点睛、时尚人物、大留白。",
+      "ref_image": "images/individual/FH/FH-011.webp"
+    },
+    {
+      "number": 166,
+      "code": "FH-012",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Indie Zine Rough Drawing",
+      "author": "Indie Zine 粗糙手绘",
+      "traits_zh": "签字笔、故意不专业、Low-fi、地下刊物感。",
+      "ref_image": "images/individual/FH/FH-012.webp"
+    },
+    {
+      "number": 167,
+      "code": "FH-013",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Two-Color Risograph Drawing",
+      "author": "Risograph / 双色孔版手绘",
+      "traits_zh": "双色套印、轻微错版、粗颗粒、纸张质感。",
+      "ref_image": "images/individual/FH/FH-013.webp"
+    },
+    {
+      "number": 168,
+      "code": "FH-014",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Crayon Editorial",
+      "author": "Crayon Editorial / 蜡笔社论",
+      "traits_zh": "粗蜡笔、越界填色、颗粒、成人主题 + 儿童画感。",
+      "ref_image": "images/individual/FH/FH-014.webp"
+    },
+    {
+      "number": 169,
+      "code": "FH-015",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Colored Pencil Diary",
+      "author": "Colored Pencil Diary / 彩铅日记",
+      "traits_zh": "铅笔轮廓、轻柔彩铅、纸纹、生活记录。",
+      "ref_image": "images/individual/FH/FH-015.webp"
+    },
+    {
+      "number": 170,
+      "code": "FH-016",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Brush-Pen Cartoon",
+      "author": "Brush Pen Cartoon / 毛笔漫画",
+      "traits_zh": "粗细变化巨大、黑色笔刷、强动作、强表情。",
+      "ref_image": "images/individual/FH/FH-016.webp"
+    },
+    {
+      "number": 171,
+      "code": "FH-017",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "One-Line Character",
+      "author": "One-Line Character / 单线人物画",
+      "traits_zh": "连续线、极少结构、现代极简、时尚人物。",
+      "ref_image": "images/individual/FH/FH-017.webp"
+    },
+    {
+      "number": 172,
+      "code": "FH-018",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Naive Folk Cartoon",
+      "author": "Naive Folk Cartoon / 稚拙民间漫画",
+      "traits_zh": "错透视、怪比例、直接色块、朴拙成人幽默。",
+      "ref_image": "images/individual/FH/FH-018.webp"
+    },
+    {
+      "number": 173,
+      "code": "FH-019",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Primitive Marker Cartoon",
+      "author": "Primitive Marker Cartoon / 粗马克笔人物",
+      "traits_zh": "粗黑线、简单大形、歪比例、极强小尺寸辨识度。",
+      "ref_image": "images/individual/FH/FH-019.webp"
+    },
+    {
+      "number": 174,
+      "code": "FH-020",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Dry-Brush Editorial",
+      "author": "Dry Brush Editorial / 干笔社论",
+      "traits_zh": "断裂笔刷、干涩纸纹、成熟抽象人物。",
+      "ref_image": "images/individual/FH/FH-020.webp"
+    },
+    {
+      "number": 175,
+      "code": "FH-021",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Ink with Flat Spot Color",
+      "author": "Ink + Flat Spot Color / 墨线点色",
+      "traits_zh": "黑墨主体 + 单一强调色、极简但醒目。",
+      "ref_image": "images/individual/FH/FH-021.webp"
+    },
+    {
+      "number": 176,
+      "code": "FH-022",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Notebook Margin Cartoon",
+      "author": "Notebook Margin Cartoon / 课本边角漫画",
+      "traits_zh": "圆珠笔感、小人物、箭头注释、随手草图。",
+      "ref_image": "images/individual/FH/FH-022.webp"
+    },
+    {
+      "number": 177,
+      "code": "FH-023",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Deadpan Doodle",
+      "author": "Deadpan Doodle / 冷脸涂鸦",
+      "traits_zh": "人物不演、表情平静、荒谬场景制造笑点。",
+      "ref_image": "images/individual/FH/FH-023.webp"
+    },
+    {
+      "number": 178,
+      "code": "FH-024",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Awkward Cute",
+      "author": "Awkward Cute / 怪尴尬手绘",
+      "traits_zh": "比例别扭、眼神游离、怪但可爱、社恐感。",
+      "ref_image": "images/individual/FH/FH-024.webp"
+    },
+    {
+      "number": 179,
+      "code": "FH-025",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Heta-Uma",
+      "author": "Heta-Uma / ヘタウマ",
+      "traits_zh": "“画得不好但很好看”、粗糙比例、怪趣成人感。",
+      "ref_image": "images/individual/FH/FH-025.webp"
+    },
+    {
+      "number": 180,
+      "code": "FH-026",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Showa Retro Girl Illustration",
+      "author": "昭和レトロ少女",
+      "traits_zh": "昭和杂志人物、旧印刷、有限色、复古少女。",
+      "ref_image": "images/individual/FH/FH-026.webp"
+    },
+    {
+      "number": 181,
+      "code": "FH-027",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Heisei Girls Diary Illustration",
+      "author": "平成ガールズ日記",
+      "traits_zh": "90s–00s 手帐、贴纸、圆珠笔、少女杂志感。",
+      "ref_image": "images/individual/FH/FH-027.webp"
+    },
+    {
+      "number": 182,
+      "code": "FH-028",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Airy Transparent Watercolor",
+      "author": "透明水彩淡彩",
+      "traits_zh": "大量白纸、轻水彩、低覆盖率、柔和湿边。",
+      "ref_image": "images/individual/FH/FH-028.webp"
+    },
+    {
+      "number": 183,
+      "code": "FH-029",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Copic Pastel",
+      "author": "Copic Pastel",
+      "traits_zh": "马克笔叠色、柔和糖果色、纸面笔触。",
+      "ref_image": "images/individual/FH/FH-029.webp"
+    },
+    {
+      "number": 184,
+      "code": "FH-030",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Kissaten Retro Sketch",
+      "author": "喫茶店 Retro Sketch",
+      "traits_zh": "昭和复古暖褐调、钢笔轻线淡彩、温润琥珀与焦糖色系、质朴慢节奏复古插画质感。",
+      "ref_image": "images/individual/FH/FH-030.webp"
+    },
+    {
+      "number": 185,
+      "code": "FH-031",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Creamy Social-Media Doodle",
+      "author": "小红书奶油手绘",
+      "traits_zh": "奶油白、粉黄绿、圆线、轻松可爱。",
+      "ref_image": "images/individual/FH/FH-031.webp"
+    },
+    {
+      "number": 186,
+      "code": "FH-032",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "High-Saturation Social Doodle",
+      "author": "小红书高饱和涂鸦",
+      "traits_zh": "橙蓝绿粉、高饱和、粗线、Sticker 与 doodle 元素。",
+      "ref_image": "images/individual/FH/FH-032.webp"
+    },
+    {
+      "number": 187,
+      "code": "FH-033",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Korean High-Saturation Pop Doodle",
+      "author": "韩国高饱和涂鸦",
+      "traits_zh": "高饱和韩系波普风、圆润流畅粗黑轮廓线、明艳色块平涂、图形化小元素点缀、活泼跳跃的平面节奏。",
+      "ref_image": "images/individual/FH/FH-033.webp"
+    },
+    {
+      "number": 188,
+      "code": "FE-048",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Chinese Retro Lianhuanhua",
+      "author": "中式复古连环画",
+      "traits_zh": "黑色细线、旧纸、有限色、传统叙事。",
+      "ref_image": "images/individual/FE/FE-048.webp"
+    },
+    {
+      "number": 189,
+      "code": "FE-049",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "New-Guochao Flat Gongbi",
+      "author": "新国潮工笔扁平",
+      "traits_zh": "工笔结构 + 平面色块 + 金色/传统纹样。",
+      "ref_image": "images/individual/FE/FE-049.webp"
+    },
+    {
+      "number": 190,
+      "code": "FE-050",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Modern Dunhuang Illustration",
+      "author": "敦煌新插画",
+      "traits_zh": "飞天曲线、矿物色、莲花云纹、壁画颗粒。",
+      "ref_image": "images/individual/FE/FE-050.webp"
+    },
+    {
+      "number": 191,
+      "code": "FE-051",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Modernized Song-Dynasty Light Color",
+      "author": "宋画淡彩现代化",
+      "traits_zh": "米白留白、细线、青绿赭石、古典安静。",
+      "ref_image": "images/individual/FE/FE-051.webp"
+    },
+    {
+      "number": 192,
+      "code": "FE-052",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "New-Chinese Tiny Ink Figures",
+      "author": "新中式水墨小人",
+      "traits_zh": "大留白、水墨晕染、小人物、东方情绪。",
+      "ref_image": "images/individual/FE/FE-052.webp"
+    },
+    {
+      "number": 193,
+      "code": "FE-053",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Cantonese Dim-Sum Guochao",
+      "author": "广式早茶国潮",
+      "traits_zh": "岭南元素、点心、暖橙青绿、生活国潮。",
+      "ref_image": "images/individual/FE/FE-053.webp"
+    },
+    {
+      "number": 194,
+      "code": "FE-054",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Shanghai Calendar-Poster Retro",
+      "author": "海派月份牌 Retro",
+      "traits_zh": "20–30 年代上海商业画、女性、复古广告色。",
+      "ref_image": "images/individual/FE/FE-054.webp"
+    },
+    {
+      "number": 195,
+      "code": "FE-055",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Republic-Era Advertising Redesign",
+      "author": "民国广告画再设计",
+      "traits_zh": "旧商业人物、平涂、复古字体结构、现代化简化。",
+      "ref_image": "images/individual/FE/FE-055.webp"
+    },
+    {
+      "number": 196,
+      "code": "FH-034",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Oil-Pastel Healing Illustration",
+      "author": "油画棒治愈手绘",
+      "traits_zh": "粗颗粒、蜡质色块、奶油高饱和、拙朴人物。",
+      "ref_image": "images/individual/FH/FH-034.webp"
+    },
+    {
+      "number": 197,
+      "code": "FH-035",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Childlike Crayon Naive Style",
+      "author": "儿童蜡笔稚拙风",
+      "traits_zh": "不准比例、蜡笔越线、高纯色、童真怪萌。",
+      "ref_image": "images/individual/FH/FH-035.webp"
+    },
+    {
+      "number": 198,
+      "code": "FH-036",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Black-White Pen Deadpan Humor",
+      "author": "黑白钢笔冷幽默",
+      "traits_zh": "极简黑线、冷脸人物、大留白、视觉梗。",
+      "ref_image": "images/individual/FH/FH-036.webp"
+    },
+    {
+      "number": 199,
+      "code": "FH-037",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Red-Blue Riso Guochao",
+      "author": "红蓝双色孔版 / Riso 国潮",
+      "traits_zh": "红蓝套印、错版颗粒、中国元素、青年 Zine。",
+      "ref_image": "images/individual/FH/FH-037.webp"
+    },
+    {
+      "number": 200,
+      "code": "FH-038",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Mid-century Deadpan Ink Mascot",
+      "author": "Mid-century Deadpan Ink Mascot",
+      "traits_zh": "黑白墨线、细长身体、成人服装、冷脸、强留白、Mid-century 社论味。",
+      "ref_image": "images/individual/FH/FH-038.webp"
+    },
+    {
+      "number": 201,
+      "code": "FE-032",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Delicate Youth Narrative Comic",
+      "author": "阿梗",
+      "traits_zh": "偏写实的人物比例与青春群像；细腻线稿，水彩、水墨与版画经验融入彩色画面；重视光线、环境与人物情绪，画面清爽但不是“大头萌系日常”。",
+      "ref_image": "images/individual/FE/FE-032.webp"
+    },
+    {
+      "number": 202,
+      "code": "FE-033",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Dreamy Emotional Picturebook Comic",
+      "author": "寂地",
+      "traits_zh": "清新温暖而带淡淡忧伤；色彩承担情绪表达，现实场景与幻想意象交织；人物和空间具有绘本式象征性，文字与画面共同完成叙事。",
+      "ref_image": "images/individual/FE/FE-033.webp"
+    },
+    {
+      "number": 203,
+      "code": "FE-034",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Classical Chinese Fine-Line Manga",
+      "author": "夏达",
+      "traits_zh": "细密、灵秀的线条和人物塑造；古典服饰、建筑与自然背景考究；人物情绪含蓄，擅长历史与古风长篇叙事，不宜简化为“古风美女插画”。",
+      "ref_image": "images/individual/FE/FE-034.webp"
+    },
+    {
+      "number": 204,
+      "code": "FE-035",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Faceless New-Chinese Figure Illustration",
+      "author": "呼葱觅蒜",
+      "traits_zh": "标志性的“无脸古装群像”；以发型、服装、轮廓、动作和环境传达身份与情绪；人物多修长、弱化五官，强调衣袂节奏、光影和电影感构图，追求“无脸有魂”。",
+      "ref_image": "images/individual/FE/FE-035.webp"
+    },
+    {
+      "number": 205,
+      "code": "FE-036",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Chinese Pet Deadpan Cartoon",
+      "author": "白茶",
+      "traits_zh": "新国风冷幽默萌系手绘、纸上手绘墨线停顿笔压、透明国画水色叠染与纸纹肌理、留白透气、诙谐解构的轻中式日常趣味。",
+      "ref_image": "images/individual/FE/FE-036.webp"
+    },
+    {
+      "number": 206,
+      "code": "FE-037",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Philosophical Minimal Dog Cartoon",
+      "author": "慕容引刀",
+      "traits_zh": "极简哲学手绘风、大面积空灵纸面留白、极简线条勾勒孤立主体、少量暖色平涂点缀、微小与空旷对比构图、充满冷幽默与现代哲思寓言感。",
+      "ref_image": "images/individual/FE/FE-037.webp"
+    },
+    {
+      "number": 207,
+      "code": "FE-038",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Minimal Visual-Pun Cartoon",
+      "author": "Tango",
+      "traits_zh": "寥寥几笔、黑白或极少色彩、大留白；把日常物件、人物和动物重新组合形成视觉双关；逻辑清晰但结果荒诞，常用无字或极少文字制造“看懂后一笑”的瞬间。",
+      "ref_image": "images/individual/FE/FE-038.webp"
+    },
+    {
+      "number": 208,
+      "code": "FE-039",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Conceptual Eastern Film Poster Design",
+      "author": "黄海",
+      "traits_zh": "以电影核心概念为先，而非固定画法；擅长“减法”、视觉隐喻与大尺度留白，常借鉴水墨、书法、传统图形与东方空间意识；摄影、插画、字体、图形会随项目变化。",
+      "ref_image": "images/individual/FE/FE-039.webp"
+    },
+    {
+      "number": 209,
+      "code": "FE-040",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Digital Chinese Gongbi Fantasy",
+      "author": "张旺",
+      "traits_zh": "用数位板和数字笔刷模拟中国画皴、擦、点、染；重视白描、工笔人物、衣纹和结构；题材常取古典文学、志怪、神话与历史，具有严谨线描和数字水墨结合的特征。",
+      "ref_image": "images/individual/FE/FE-040.webp"
+    },
+    {
+      "number": 210,
+      "code": "FE-041",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Contemporary Chinese Ink Picturebook",
+      "author": "熊亮",
+      "traits_zh": "中国水墨的线条与墨色为核心，但叙事结构现代；造型简练、灵动、略带拙趣与怪趣；把传统神祇、民俗和东方哲学转换成儿童可以进入的日常童话。",
+      "ref_image": "images/individual/FE/FE-041.webp"
+    },
+    {
+      "number": 211,
+      "code": "FE-042",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Wild Chinese Ink Fantasy Comic",
+      "author": "早稻",
+      "traits_zh": "铅笔、毛笔、墨水、水彩与有质感纸张并用；墨线狂放、干湿与飞白明显，静态细节与强烈动作并存；常见少年侠客、山林、妖怪与志怪幻想，气质野、孤独而自由。",
+      "ref_image": "images/individual/FE/FE-042.webp"
+    },
+    {
+      "number": 212,
+      "code": "FE-043",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Hong Kong Urban Female Comic Illustration",
+      "author": "门小雷",
+      "traits_zh": "强烈的女性主体意识与身体表现；人物自信、性感但不以媚态为核心；水彩、漫画线条、时装与香港都市经验交织，构图自由且有当代独立漫画气质。",
+      "ref_image": "images/individual/FE/FE-043.webp"
+    },
+    {
+      "number": 213,
+      "code": "FE-044",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Gentle Seasonal Nature Illustration",
+      "author": "卤猫",
+      "traits_zh": "长期围绕四季、自然、旅行和日常生活；人物常缩小在更大的环境中，强调人与自然的关系；色彩柔和明亮、笔触松弛，画面带梦境感、季节光线和安静的孤独感。",
+      "ref_image": "images/individual/FE/FE-044.webp"
+    },
+    {
+      "number": 214,
+      "code": "FE-045",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Warm Nostalgic Everyday Picturebook",
+      "author": "天朝羽",
+      "traits_zh": "作者自述关键词为“温暖、感动、记录”；常以80后成长记忆、家庭、友情与生活阶段为内容；画面偏日记和绘本叙事，柔和温暖，偶尔进入荒诞或黑白想象。",
+      "ref_image": "images/individual/FE/FE-045.webp"
+    },
+    {
+      "number": 215,
+      "code": "FE-046",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Realistic Absurdist Webcomic",
+      "author": "左手韩",
+      "traits_zh": "基础造型相对写实，人物面部和肢体却高度表演化；夸张表情、无厘头台词、鬼畜式节奏和电影分镜制造喜剧反差；作者常自拍表情作为绘画参考。",
+      "ref_image": "images/individual/FE/FE-046.webp"
+    },
+    {
+      "number": 216,
+      "code": "FE-047",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Beijing Hutong Watercolor Graphic Novel",
+      "author": "聂峻",
+      "traits_zh": "全水彩手绘、明快色彩、轻松线条与流畅分镜；擅长老北京胡同、街坊日常与儿童视角，把现实生活和轻度奇幻自然融合，空间细节丰富但整体温暖轻盈。",
+      "ref_image": "images/individual/FE/FE-047.webp"
+    },
+    {
+      "number": 217,
+      "code": "FF-001",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Stylized 3D Cartoon Personality",
+      "author": "OscarAI",
+      "traits_zh": "奇想风格化3D卡通美学、夸张头身比例、富有表现力的大眼、独特剪影轮廓与精细触感材质纹理；具有现代动画长片质感。",
+      "ref_image": "images/individual/FF/FF-001.webp"
+    },
+    {
+      "number": 218,
+      "code": "FB-020",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Quirky 60s-70s Retro Storybook Illustration",
+      "author": "OscarAI",
+      "traits_zh": "60-70年代复古儿童绘本插画感、夸张大眼睛与生动面部特征、粗糙手绘线条、质朴色铅笔/蜡笔颗粒质感、暖调复古配色、简练几何轮廓与怪诞可爱的人物造型。",
+      "ref_image": "images/individual/FB/FB-020.webp"
+    },
+    {
+      "number": 219,
+      "code": "FB-021",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Charming Vintage Storybook Illustration",
+      "author": "OscarAI",
+      "traits_zh": "复古暖调手绘儿童绘本插画风、质感蜡笔与彩铅颗粒肌理、松弛粗糙的墨水轮廓线、夸张生动的大眼睛与古怪可爱角色造型、复古纸本留边边框、明亮温暖的欧式复古动画叙事感。",
+      "ref_image": "images/individual/FB/FB-021.webp"
+    },
+    {
+      "number": 220,
+      "code": "FF-002",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Stylized Graphic 2D Animation Character",
+      "author": "OscarAI",
+      "traits_zh": "现代2D动画概念设计风、干练利落的几何剪影、大块平涂与微质感光影、夸张修长的身体比例、极富个性的面部轮廓与黑框眼镜造型、清新明快的角色概念原画感。",
+      "ref_image": "images/individual/FF/FF-002.webp"
+    },
+    {
+      "number": 221,
+      "code": "FF-003",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Tactile Felt & Knitted 3D Puppet",
+      "author": "OscarAI",
+      "traits_zh": "定格动画微缩实体质感、温润质朴的手工羊毛毡与微毛绒纤维肌理、童趣复古粉彩低饱和色系、柔和漫射影棚柔光。",
+      "ref_image": "images/individual/FF/FF-003.webp"
+    },
+    {
+      "number": 222,
+      "code": "FB-022",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Mid-Century Poetic Ink & Watercolor Storybook",
+      "author": "OscarAI",
+      "traits_zh": "二十世纪中叶经典复古儿童绘本风、细腻松弛的钢笔墨水线条、清透柔和的水彩晕染、大面积纯净留白、质朴水彩纸纹理、丁丁历险记般的诗意复古童趣。",
+      "ref_image": "images/individual/FB/FB-022.webp"
+    },
+    {
+      "number": 223,
+      "code": "FB-023",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Whimsical Watercolor Die-Cut Sticker Cartoon",
+      "author": "OscarAI",
+      "traits_zh": "手绘水彩贴纸风、圆形模切与干净白边边框、明亮灵动的大眼睛与微卷发丝、温润水彩与不透明水粉质感、治愈可爱的现代儿童插画与潮玩贴纸美学。",
+      "ref_image": "images/individual/FB/FB-023.webp"
+    },
+    {
+      "number": 224,
+      "code": "FF-004",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Retro 70s Tactile Wool & Clay Stop-Motion Puppet",
+      "author": "OscarAI",
+      "traits_zh": "70年代复古定格动画人偶风、温润黏土与羊羔绒/颗粒毛圈布料触感、暖调复古暖棕与姜黄配色、朴拙可爱的五官与夸张大脚大耳、怀旧儿童剧集的微缩实体感。",
+      "ref_image": "images/individual/FF/FF-004.webp"
+    },
+    {
+      "number": 225,
+      "code": "FF-005",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Textured Cut-Paper Collage Storybook",
+      "author": "OscarAI",
+      "traits_zh": "复古手工剪纸拼贴绘本风、几何块面切割与质朴纸张撕边肌理、多层纹理纸张套叠、复古哑光大地与红黄色系、简练图形化的人物肖像与版画手工感。",
+      "ref_image": "images/individual/FF/FF-005.webp"
+    },
+    {
+      "number": 226,
+      "code": "FB-024",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Painterly Gouache Animation Storybook",
+      "author": "OscarAI",
+      "traits_zh": "温暖厚涂水粉动画插画风、松弛可见的干湿画笔笔触、夸张清澈的纯真大眼、温润电影感柔光与雪景氛围、复古绘本与现代动画长片概念美术质感。",
+      "ref_image": "images/individual/FB/FB-024.webp"
+    },
+    {
+      "number": 227,
+      "code": "FF-006",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Deadpan Stylized 3D Urban Character",
+      "author": "Ahmed",
+      "traits_zh": "现代风格化3D黏土/胶体角色雕刻、略带厌世与冷幽默的死鱼眼夸张神态、独特的拉长头部与夸张下颌剪影、哑光微雕质感、生动诙谐的都市通勤者小剧场。",
+      "ref_image": "images/individual/FF/FF-006.webp"
+    },
+    {
+      "number": 228,
+      "code": "FF-007",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Scandinavian Folk-Art Naive Storybook",
+      "author": "OscarAI",
+      "traits_zh": "北欧极简民间艺术绘本风、质朴稚拙的童趣造型、柔和哑光大地色系、松弛质感手绘笔触与克制留白、带有温暖手工民俗温度。",
+      "ref_image": "images/individual/FF/FF-007.webp"
+    },
+    {
+      "number": 229,
+      "code": "FA-036",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Minimalist Organic Pastel Editorial",
+      "author": "OscarAI",
+      "traits_zh": "现代极简编辑插画风、轻细灵动的铅笔/墨线、抽象有机几何形状、柔和莫兰迪粉彩色调、微颗粒纸本噪点与呼吸感留白。",
+      "ref_image": "images/individual/FA/FA-036.webp"
+    },
+    {
+      "number": 230,
+      "code": "FB-025",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Vintage Ink & Watercolor Comic Storybook",
+      "author": "OscarAI",
+      "traits_zh": "经典复古手绘漫画绘本风、生动流畅的蘸水笔墨水线条、温润质朴的水彩平涂晕染、复古报刊插画排线、大眼睛与红润脸蛋的可爱人物造型、温暖怀旧的童年冒险叙事感。",
+      "ref_image": "images/individual/FB/FB-025.webp"
+    },
+    {
+      "number": 231,
+      "code": "FA-037",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Chic Urban Editorial Motion Character",
+      "author": "Ahmed",
+      "traits_zh": "现代都市时尚编辑插画风、优雅舒展的动态剪影、松弛大方的服饰垂坠感、哑光粉彩与柔和铅笔微颗粒纹理、暖色提亮撞色、兼具高级时尚感与动画角色设计的清爽气质。",
+      "ref_image": "images/individual/FA/FA-037.webp"
+    },
+    {
+      "number": 232,
+      "code": "FF-008",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Fuzzy Plush Toy 3D Character",
+      "author": "OscarAI",
+      "traits_zh": "蓬松柔软的雪尼尔毛绒纤维触感、明快马卡龙粉彩配色、圆润几何微缩体块感、温和无影柔光照明、潮流艺术玩具立体质感。",
+      "ref_image": "images/individual/FF/FF-008.webp"
+    },
+    {
+      "number": 233,
+      "code": "FB-026",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Warm Gouache & Colored Pencil Storybook Character",
+      "author": "OscarAI",
+      "traits_zh": "温暖水粉与彩色铅笔手绘绘本风、细腻柔和的铅笔颗粒质感与排线肌理、圆润饱满的卡通面部轮廓、大黑框眼镜与可爱红鼻头、治愈温馨的现代儿童插画质感。",
+      "ref_image": "images/individual/FB/FB-026.webp"
+    },
+    {
+      "number": 234,
+      "code": "FF-009",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Chunky Knit Mohair Stop-Motion Puppet",
+      "author": "OscarAI",
+      "traits_zh": "定格动画式粗棒针编织与长毛马海毛微纤维肌理、微缩实体定格偶模型质感、低调复古暖调光影、手工艺温润体块感。",
+      "ref_image": "images/individual/FF/FF-009.webp"
+    },
+    {
+      "number": 235,
+      "code": "FB-027",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Edwardian Vintage Ink Fashion Editorial",
+      "author": "OscarAI",
+      "traits_zh": "复古墨水插画风、精美利落的钢笔交叉排线与羽化阴影、修长典雅的图形化剪影、复古蓝与芥末黄点缀平涂、大面积呼吸感留白与诗意文学氛围。",
+      "ref_image": "images/individual/FB/FB-027.webp"
+    },
+    {
+      "number": 236,
+      "code": "FF-010",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Stylized 3D Animation Feature Character",
+      "author": "OscarAI",
+      "traits_zh": "现代3D动画长片角色概念质感、温润细腻的次表面散射材质（SSS）、圆润流线形体雕刻感、柔和三点式工作棚暖调布光。",
+      "ref_image": "images/individual/FF/FF-010.webp"
+    },
+    {
+      "number": 237,
+      "code": "FF-011",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Chubby Pastel Knitted Toy 3D Character",
+      "author": "OscarAI",
+      "traits_zh": "软萌棉线织物与哑光黏土复合3D质感、糖果粉彩马卡龙高明度配色、圆润饱满的微缩实体造型感、柔和清澈的工作室柔光。",
+      "ref_image": "images/individual/FF/FF-011.webp"
+    },
+    {
+      "number": 238,
+      "code": "FH-039",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Quirky Fantasy Sketchbook Character Concept",
+      "author": "OscarAI",
+      "traits_zh": "奇幻动画概念速写风、松散纤细的钢笔墨线、质朴水彩晕染与颗粒纸感、精灵耳与慵懒不羁的叛逆神态、层次丰富的异域服饰设计与独立动画设定集美学。",
+      "ref_image": "images/individual/FH/FH-039.webp"
+    },
+    {
+      "number": 239,
+      "code": "FG-001",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Late-80s Cyberpunk Dark OVA Cel Anime",
+      "author": "OscarAI",
+      "traits_zh": "80年代末日本黑暗赛博朋克OVA赛璐珞动画风、锐利手绘勾线、浓郁阴郁的丙烯手绘背景、高对比度硬光影、冷艳魅惑的女性肖像与黄金时代动画胶片质感。",
+      "ref_image": "images/individual/FG/FG-001.webp"
+    },
+    {
+      "number": 240,
+      "code": "FE-056",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Pale Lacquer & Raden Decorative Illustration",
+      "author": "素漆螺钿插画风",
+      "traits_zh": "**当代新中式浅色漆画式二维装饰插画，融合中国古典人物画的造型语言与现代平面设计。整体首先呈现为平面装饰画，而非传统工笔写实绘画。造型高度概括，轮廓完整流畅，人物比例与形态根据主题自适应，但始终保持简化、纤细、含蓄；面部几乎不塑造真实体积，五官简洁、符号化、留白化，肤色均匀平整。** **以清晰轮廓、大面积平涂色块和极少量柔和过渡塑造形体，内部细节明显删减并图案化；弱明暗、弱透视、弱空间纵深，不表现真实光源，不使用空气透视和写实景深。** **整体采用高明度、浅暖色基调，但避免颜色过度灰化、粉化和褪色。画面约 65%–80% 保持象牙白、米白、浅杏、暖灰、浅玉色等明亮区域；朱砂、石青、石绿、灰蓝、浅赭等传统矿物色作为有限的中等面积色块使用。整体饱和度在原有浅雅基础上轻微提升约 10%–15%，使朱砂更鲜润、石青更清透、石绿更明确，但仍保持柔和克制，不进入高饱和、浓艳或艳俗状态。** **色彩关系强调“浅底 + 少量较纯色块”的对比：大面积背景和肤色继续保持低饱和、高明度，服饰边缘、器物、花叶、局部装饰可以使用稍纯一些的朱砂红、石青蓝、石绿色形成视觉节奏。避免整幅画平均增艳，也避免所有颜色同时提高饱和度。** **深色只承担少量轮廓、结构与视觉锚点，禁止形成大面积黑色或深褐色块，避免黑漆底、暗金底和厚重宫廷色调。深色面积应明显少于浅色和中性色，整体仍保持通透、明亮、柔和。** **表面保留中国传统漆艺的温润、细腻和微微矿物质感，但以浅色漆面、哑光漆面和柔和矿物颜料质感为主。色彩表面可以具有轻微矿物颜料的颗粒感、天然色差和温润厚度，但不追求厚重黑漆、金箔堆积、高反射或珠宝般光泽。** **螺钿与贝母仅作为极少量的“装饰性镶嵌层”使用，而不是全局材质。虹彩区域控制在画面约 3%–8%，只出现在具有明确装饰属性的局部纹样、边缘、点缀区域或次要表面中；不得随机覆盖主要造型，不改变主体原本的材质属性。** **螺钿效果应呈现为薄片状、细碎、局部、克制的贝母色偏，可出现极轻微的青绿、粉紫、淡蓝虹彩，但综合色彩必须服从整体矿物色体系，而不是形成大片闪光、水晶化、金属化或珠宝化效果。** **尤其保持主体核心形态、皮肤、面部、主要大色块和大面积背景的材质纯净，不被螺钿纹理侵入。虹彩只作为视觉点睛，而不是画面主要质感。** **画面强调装饰性构成，通过平面叠压、轮廓遮挡、局部越界和形状穿插建立层次；空间更接近漆画、壁画、屏风画与现代装饰画的组织逻辑，而不是现实场景透视。** **整体气质明亮、温润、静谧、古雅、精致、轻盈、含蓄。相比传统低饱和新中式插画，色彩稍微更鲜活、更清澈、更有矿物颜料的纯净感，但仍然保持高级、克制和东方审美，不做浓艳国潮，不做鲜艳商业插画。** **避免：大面积黑色、黑漆底、暗金色调、厚重宫廷感、全局螺钿化、随机虹彩覆盖、大块贝壳拼贴、水晶化、珠宝化、过度灰粉、过度奶油色、全画面褪色、低对比到发白、浓艳国潮、高饱和撞色、荧光色、写实工笔、真实人体塑造、现代古风 CG、摄影感、电影光影、真实三维空间、写实山水透视、复杂衣纹、精细刺绣、高密度环境细节、仙侠氛围。**",
+      "ref_image": "images/individual/FE/FE-056.webp"
+    },
+    {
+      "number": 241,
+      "code": "FG-002",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Classic 60s-70s Xerox Cel Animation",
+      "author": "OscarAI",
+      "traits_zh": "60-70年代经典静电复印(Xerox)手绘赛璐珞动画风、生动微糙的石墨铅笔动态勾线、古典手绘水粉城堡背景、优雅灵动的迪士尼黄金时代复古人物造型。",
+      "ref_image": "images/individual/FG/FG-002.webp"
+    },
+    {
+      "number": 242,
+      "code": "FE-057",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Contemporary Peking Opera Comic Illustration",
+      "author": "当代戏曲漫画插画风",
+      "traits_zh": "当代手绘戏曲漫画插画风，借用中国京剧人物画谱、京剧脸谱和老派中国戏曲漫画的造型语言，并以现代插画审美重新简化和整理。古代人物：保留明显的戏曲角色特征。一张图中如果有多个角色，每个人都要有不同眉眼结构，让角色之间通过眼形、眉形、脸型和妆容直接形成区分；避免所有人物共用同一张“京剧脸”。现代人物：不要用脸谱和头饰，但是可以有戏曲式化妆，除了女主角，其他人都不要吊眼角。所有人物比例整体偏短、偏宽、偏压缩，约2.5～3头身，头部相对较大、躯干较短、腿短、手脚小；即使人物处于坐姿、奔跑、打斗或其他动作中，也不要恢复正常写实人体比例，而要始终保持紧凑、团块化、略带笨拙的戏曲漫画体态。人物、动物、器物和环境都可根据性格与剧情进行概括、压缩、夸张和变形，造型紧凑、歪斜、略带拙趣。使用松弛清晰的黑色手绘墨线，搭配经过现代插画化提亮的朱红、翠绿、湖蓝、鹅黄、粉紫、青绿等中高明度东方色彩，以大色块和平涂为主，整体明快、轻盈、干净，不做灰暗复古和仿古做旧。画面强调大轮廓、低细节密度和大量负空间，人物高度概括，场景不必完整展开，只保留最能说明情境的局部元素和少量环境线索，避免复杂建筑、密集军阵、繁复纹样和满画面铺陈。整体既有京剧脸谱和老派戏曲漫画的怪趣、程式感与角色性，又具有当代插画的简洁、鲜亮、轻松和设计感。人物高度概括，背景简洁，保留大量负空间。",
+      "ref_image": "images/individual/FE/FE-057.webp"
+    },
+    {
+      "number": 243,
+      "code": "FB-028",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Loose Ink & Gouache Storybook Studio",
+      "author": "OscarAI",
+      "traits_zh": "松散墨水线条与水粉手绘插画风、率性写意的笔触排线、大头蓬松卷发与胡须大叔与宠物鸭子、温馨充满故事感的欧式生活日常画室。",
+      "ref_image": "images/individual/FB/FB-028.webp"
+    },
+    {
+      "number": 244,
+      "code": "FH-040",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Medieval Dark Fantasy Ink & Ochre Illustration",
+      "author": "OscarAI",
+      "traits_zh": "中世纪暗黑奇幻墨线插画风、精密细腻的钢笔交错排线、暗调羊皮纸暖赭色调、压迫感十足的重装牛角铠甲骑士与古老石阶遗迹氛围。",
+      "ref_image": "images/individual/FH/FH-040.webp"
+    },
+    {
+      "number": 245,
+      "code": "FG-003",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Classic 80s-90s Heroic Fantasy Cel Anime",
+      "author": "OscarAI",
+      "traits_zh": "80-90年代经典剑与魔法奇幻赛璐珞动画风、纯正手绘赛璐珞质感、红发持剑女勇士与古堡阴影下的重甲战士、古典戏剧性冷暖打光。",
+      "ref_image": "images/individual/FG/FG-003.webp"
+    },
+    {
+      "number": 246,
+      "code": "FG-004",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Vintage 70s European Comic Animation Cel",
+      "author": "OscarAI",
+      "traits_zh": "70年代欧洲传统手绘手作动画风、质朴粗糙的手绘石墙背景、夸张滑稽的红发大胡子卫兵与尖帽侍从、古典讽刺动画与阿斯特里克斯式的幽默神态。",
+      "ref_image": "images/individual/FG/FG-004.webp"
+    },
+    {
+      "number": 247,
+      "code": "FG-005",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Modern Cinematic 2D Character Animation",
+      "author": "OscarAI",
+      "traits_zh": "现代电影级2D动画角色插画风、灵动深邃的大眼睛与微卷盘发墨镜、细腻柔和的室内环境光影与利落干净的动画清线造型。",
+      "ref_image": "images/individual/FG/FG-005.webp"
+    },
+    {
+      "number": 248,
+      "code": "FF-012",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Tactile Soft 3D Claymation & Storybook Character",
+      "author": "OscarAI",
+      "traits_zh": "手作触感软萌3D黏土定格动画风、圆润柔和造型与趣味夸张身体比例、微颗粒手作黏土肌理、生动鲜明的个性化角色、介于定格动画玩偶与现代儿童插画绘本之间的温暖美学。",
+      "ref_image": "images/individual/FF/FF-012.webp"
+    },
+    {
+      "number": 249,
+      "code": "FF-013",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Tactile Papercraft & Fabric 3D Cartoon",
+      "author": "OscarAI",
+      "traits_zh": "纸雕+折纸+布纹质感3D卡通风、夸张生动五官与趣味身体比例、真实微距立体柔光光影。",
+      "ref_image": "images/individual/FF/FF-013.webp"
+    },
+    {
+      "number": 250,
+      "code": "FG-006",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Stylized Cinematic Action-Comedy Character",
+      "author": "Shinyi",
+      "traits_zh": "风格化大块面剪影动画插画风、夸张强壮的胡子大叔与市井风情、干练几何块面平涂与微颗粒光影、充满动势与幽默张力的街头角色原画。",
+      "ref_image": "images/individual/FG/FG-006.webp"
+    },
+    {
+      "number": 251,
+      "code": "FB-029",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Charming Children Crayon Storybook",
+      "author": "儿童蜡笔手绘绘本",
+      "traits_zh": "儿童蜡笔手绘绘本风、粗蜡笔涂抹质感与明显手绘肌理、低幼绘本插画、童真可爱、造型简化与平视视角、画面干净简约、温暖柔和马卡龙配色、明亮轻快、线条自然稚拙、整体温暖治愈。",
+      "ref_image": "images/individual/FB/FB-029.webp"
+    },
+    {
+      "number": 252,
+      "code": "FB-030",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Soft Crayon & Sumi-e Cat Storybook",
+      "author": "なっくす",
+      "traits_zh": "温润蜡笔与水墨和风绘本风、质朴手绘炭笔与蜡笔颗粒肌理、细腻毛流与柔和边缘晕染、微型对比构图与红色印章点缀、充满童趣温暖的日式日常绘本。",
+      "ref_image": "images/individual/FB/FB-030.webp"
+    },
+    {
+      "number": 253,
+      "code": "FA-038",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Minimalist Poetic Sempé Ink Doodle",
+      "author": "James Yeung",
+      "traits_zh": "极简法式诗意水墨线描风、桑贝式松弛写意小人与萌宠、大面积纯净留白、质朴手绘墨水笔触、治愈松弛的都市童心与生活小哲思。",
+      "ref_image": "images/individual/FA/FA-038.webp"
+    },
+    {
+      "number": 254,
+      "code": "FB-031",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Jimmy Liao Whimsical & Poetic Storybook Watercolor",
+      "author": "几米",
+      "traits_zh": "几米绘本插画风、大面积纯净留白与空灵通透构图、童真童趣与细腻温情、淡雅水彩晕染与柔和手绘线条、治愈诗意的绘本故事感。",
+      "ref_image": "images/individual/FB/FB-031.webp"
+    },
+    {
+      "number": 255,
+      "code": "FH-041",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Modern Minimalist Sumi-e & Red Gouache Illustration",
+      "author": "midlibrary",
+      "traits_zh": "现代极简水墨与高对比度红黑插画风、粗粝松弛的宣纸焦墨飞白干笔、大块纯色水粉撞色平涂、现代几何构图与东方意境留白。",
+      "ref_image": "images/individual/FH/FH-041.webp"
+    },
+    {
+      "number": 256,
+      "code": "FE-058",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Feng Zikai Literati Brushwork & Whimsical Ink Sketch",
+      "author": "丰子恺",
+      "traits_zh": "丰子恺文人漫画风格、大面积宣纸意境留白、朴实幽默与生活哲思趣意、简练写意的传统毛笔水墨勾勒、高度概括生动的人形动态、温润清雅的传统国画设色。",
+      "ref_image": "images/individual/FE/FE-058.webp"
+    },
+    {
+      "number": 257,
+      "code": "FE-059",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Airy Chinese Ink Fantasy Animation",
+      "author": "中国奇谭·鹅鹅鹅",
+      "traits_zh": "参考作品：中国奇谭《鹅鹅鹅》的画风。仅参考其整体视觉语言、线条、笔触、水墨质感、设色方式、人物造型语言、东方幻想气质与手绘动画感，不直接复制或延续原作中的角色、服装、道具、场景、构图、剧情和具体视觉元素；如果主题没有明确指定，默认不要引入任何原作角色或标志性元素。 保留其古朴、诡谲、含蓄、荒诞的东方水墨动画气质，但整体画面不要过暗。减少大面积黑灰和重墨压暗，避免低曝光、强暗角和大片深色阴影；提高整体明度与空气感，多使用浅墨、淡彩、米白、灰青、浅赭等高明度低饱和色彩，让纸张底色、雾气和留白参与画面。画面可以神秘、诡异，但不要靠“压黑”制造氛围，整体保持清透、柔和、层次分明。",
+      "ref_image": "images/individual/FE/FE-059.webp"
+    },
+    {
+      "number": 258,
+      "code": "FB-032",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Minimalist Atmospheric Storybook & Vast Scale Contrast",
+      "author": "yang02010",
+      "traits_zh": "现代极简绘本插画风、大面积同色系连续环境主导画面、背景极度简化并仅保留少量必要景物、人物微缩与宏大环境强烈尺度反差、安静松弛与诗意孤独氛围、非对称大面积负空间留白、主体轮廓简练概括、手绘笔触与纸张颗粒/蜡笔丙烯干刷纹理。",
+      "ref_image": "images/individual/FB/FB-032.webp"
+    },
+    {
+      "number": 259,
+      "code": "FH-042",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Van Gogh Expressive Impasto Oil Painting",
+      "author": "梵高",
+      "traits_zh": "后印象派厚涂油画质感、短促而强烈的雕塑感厚堆笔触、充满律动感与生命力的线条走势、纯正浓郁的色彩并置与情感张力；只采用梵高标志性的油画画风与笔触肌理，画面元素的选择必须完全切合指定主题，除非用户明确指定，杜绝默认套用星空漩涡、柏树、向日葵、麦田等梵高惯用符号。",
+      "ref_image": "images/individual/FH/FH-042.webp"
+    },
+    {
+      "number": 260,
+      "code": "FD-042",
+      "group": "FD",
+      "group_name": "日本当代插画",
+      "name_en": "Japanese Kawaii Mini Chibi 2D Illustration",
+      "author": "日系超萌1.5头身Q版",
+      "traits_zh": "Japanese Mini Chibi /Kawaii Chibi, 2d, 1.5 头身。",
+      "ref_image": "images/individual/FD/FD-042.webp"
+    },
+    {
+      "number": 261,
+      "code": "FF-014",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Charming 2D Animation Feature Character Visdev",
+      "author": "OscarAI",
+      "traits_zh": "温润细腻的2D动画长片角色概念设计风、大眼与黑框眼镜的生动表情、利落剪影造型与微质感笔触边缘、纯白留白背景、质朴温和的大地与森林色系、极具亲和力与故事感的动画视觉开发(visdev)艺术。",
+      "ref_image": "images/individual/FF/FF-014.webp"
+    },
+    {
+      "number": 262,
+      "code": "FG-007",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "South Park Animation Style",
+      "author": "South Park",
+      "traits_zh": "扁平几何色块、粗黑轮廓线、简化圆润人物形体、夸张圆眼与极简五官、鲜明高饱和蓝色与海洋色调、电视动画式平涂质感。",
+      "ref_image": "images/individual/FG/FG-007.webp"
+    },
+    {
+      "number": 263,
+      "code": "FG-008",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Patapon Remastered",
+      "author": "Patapon Remastered",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-008.webp"
+    },
+    {
+      "number": 264,
+      "code": "FG-009",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Don't Starve Animation Style",
+      "author": "Don’t Starve",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-009.webp"
+    },
+    {
+      "number": 265,
+      "code": "FG-010",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Cartoon Saloon Animation Style",
+      "author": "Cartoon Saloon",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-010.webp"
+    },
+    {
+      "number": 266,
+      "code": "FB-033",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Forest Children Storybook Illustration",
+      "author": "森系儿童插画",
+      "traits_zh": "新自然系治愈绘本风、高度二维平面化几何造型、清透嫩绿与大地色系点缀、圆润几何色块概括、柔和漫射环境光、弱透视与装饰性插画质感、安静温暖生命力。",
+      "ref_image": "images/individual/FB/FB-033.webp"
+    },
+    {
+      "number": 267,
+      "code": "FE-060",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Kobayashi Manga Minimal Ink Style",
+      "author": "小林漫画",
+      "traits_zh": "白底中国式极简手绘漫画；黑色毛笔/软头笔快速勾画；线条松散粗粝、粗细变化明显、略带断笔与手绘抖动；人物高度概括、比例略夸张、造型笨拙有趣；场景只保留最必要的物件与动作；大面积留白；黑色线稿为主体；脸颊、衣服或小道具加入少量红黄绿局部平涂；中国写意人物画与老式讽刺漫画的味道；",
+      "ref_image": "images/individual/FE/FE-060.webp"
+    },
+    {
+      "number": 268,
+      "code": "FE-061",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Contemporary Literati Ink Cartoon",
+      "author": "当代人文水墨漫画",
+      "traits_zh": "现代生活人物、动物和日常小场景；白色或微暖纸面、大面积留白；毛笔和墨线快速画人物；线条松弛、粗细不一、枯湿自然、允许断笔和不闭合轮廓；人物高度概括、比例略笨拙，以姿态和动作表达情绪；人物是画面的主要视觉主体；场景保留少量必要元素；墨色为主，少量朱红、赭石、石绿、湖蓝局部点染；书法题字和朱红印章自然嵌入留白；整体拙朴、松弛、幽默、闲适；现代生活速写与中国写意笔墨结合",
+      "ref_image": "images/individual/FE/FE-061.webp"
+    },
+    {
+      "number": 269,
+      "code": "FE-062",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Socialist Realist Propaganda Poster",
+      "author": "社会主义现实主义宣传画",
+      "traits_zh": "",
+      "ref_image": "images/individual/FE/FE-062.webp"
+    },
+    {
+      "number": 270,
+      "code": "FE-063",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Chinese Farmers Painting",
+      "author": "中国农民画",
+      "traits_zh": "错透视、鲜艳平涂、大量留白。",
+      "ref_image": "images/individual/FE/FE-063.webp"
+    },
+    {
+      "number": 271,
+      "code": "FE-064",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "1980s-1990s Chinese Textbook Illustration",
+      "author": "八九十年代中国课本插图风",
+      "traits_zh": "",
+      "ref_image": "images/individual/FE/FE-064.webp"
+    },
+    {
+      "number": 272,
+      "code": "FF-015",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Paper Sculpture Illustration",
+      "author": "纸雕",
+      "traits_zh": "纸雕，角色高度概括、比例略夸张、造型笨拙有趣；场景只保留最必要的物件与动作；大面积留白",
+      "ref_image": "images/individual/FF/FF-015.webp"
+    },
+    {
+      "number": 273,
+      "code": "FF-016",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Hand-Torn Paper Collage Illustration",
+      "author": "手撕纸拼贴风",
+      "traits_zh": "角色高度概括、比例略夸张、造型笨拙有趣；场景只保留最必要的物件与动作；大面积留白",
+      "ref_image": "images/individual/FF/FF-016.webp"
+    },
+    {
+      "number": 274,
+      "code": "FA-039",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Hand-Drawn Stick Figure Cartoon",
+      "author": "手绘火柴人漫画",
+      "traits_zh": "手绘火柴人漫画。人物必须采用真正的 stick figure anatomy：正常偏小的圆形头部，头部约占人物总高度 1/4～1/3；脖子、躯干、双臂、双腿主要由单根细黑线构成。肩、肘、膝只通过线条折角表达，手和脚极度简化。五官仅用两个小黑点眼睛、短线眉毛和极简单嘴型，发型用简单平涂。人物姿态依靠火柴线骨架的倾斜、弯曲、重心和四肢方向表达。黑色细手绘线条，轻微不规则，但整体清晰克制。上身/衣服用极简单的几何色块。背景根据主题使用低细节卡通，部分留白。",
+      "ref_image": "images/individual/FA/FA-039.webp"
+    },
+    {
+      "number": 275,
+      "code": "FH-043",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Vintage Risograph and Silkscreen Print Illustration",
+      "author": "复古 Risograph 与丝网印刷插画",
+      "traits_zh": "暖象牙色纤维旧纸底；深普鲁士蓝与灰珊瑚红限色双色套印；大量纸白留白与大面积负空间；手绘轮廓、蚀刻排线、断续干笔、粗颗粒半调网点、点描与平涂墨块塑形；墨色浓淡不均、磨损边缘、纸纹透出、轻微双色套印错位与局部掉墨；构图简洁疏朗，主体突出，背景层叠概括；20世纪中期复古旅行宣传插画与私人速写怀旧文学感",
+      "ref_image": "images/individual/FH/FH-043.webp"
+    },
+    {
+      "number": 276,
+      "code": "FC-029",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Clean Airy Flat Vector Illustration",
+      "author": "清透扁平插画",
+      "traits_zh": "轮廓清晰的大面积平涂色块塑造形体；造型适度概括与圆润几何化，保留关键识别特征；每个区域最多两级平面明暗与清晰硬边阴影，通过色块明度、冷暖和面积对比表现空间层次；色彩明亮清爽、柔和通透，纯净平滑的画面质感；极简主义、简洁现代，具有轻盈的现代商业插画与编辑插画感",
+      "ref_image": "images/individual/FC/FC-029.webp"
+    },
+    {
+      "number": 277,
+      "code": "FE-065",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Vintage Chinese Handmade Puppet Stop-Motion Animation",
+      "author": "中国老式手工木偶定格动画风",
+      "traits_zh": "中国老式手工木偶定格动画风；东方传统手工人偶；细长且略显笨拙的人体比例；狭长脸型、细眉凤眼、极简手绘五官与淡淡胭脂；苍白哑光的纸偶、木偶与泥偶面部；粗糙毛发纤维；朴素粗布古装，剪裁质朴，保留明显布料纤维与手工针线缝制痕迹；实体微缩手工布景，微缩道具，背景疏朗开阔与大面积空处；低技术微缩定格动画摄影棚质感，轻微胶片颗粒与浅景深；古典中式民间传说与志怪故事气息",
+      "ref_image": "images/individual/FE/FE-065.webp"
+    },
+    {
+      "number": 278,
+      "code": "FF-017",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Vox 3D Origami Collage Animation",
+      "author": "VOX 折纸3D立体拼贴动画",
+      "traits_zh": "vox 折纸3d立体拼贴动画+微缩摄影，场景有景深",
+      "ref_image": "images/individual/FF/FF-017.webp"
+    },
+    {
+      "number": 279,
+      "code": "FA-040",
+      "group": "FA",
+      "group_name": "国际社论幽默",
+      "name_en": "Minimalist 2D Hand-Drawn Doodle",
+      "author": "极简手绘",
+      "traits_zh": "极简2D手绘简笔画表现，强调概括造型、轻柔线条、低细节、天真趣味",
+      "ref_image": "images/individual/FA/FA-040.webp"
+    },
+    {
+      "number": 280,
+      "code": "FB-034",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Minimalist Doodle & Semi-Realistic Hybrid Illustration",
+      "author": "简笔与半写实融合风",
+      "traits_zh": "写实与简笔融合的混合插画风。画面中同时存在两种清晰区分的视觉语言：一部分内容采用细腻写实或半写实表现，强调自然质感、真实纹理、柔和层次、细节刻画与轻盈光感；另一部分内容采用极简2D手绘简笔画表现，强调概括造型、轻柔线条、低细节、适度留白与天真趣味。两种画法并置共存，形成明确可辨的风格反差，同时保持统一、和谐、克制的审美协调。 主体角色或主要视觉对象优先采用2D插画化表现，保持平面感、手绘感与概括感，不要做成照片感、3D感或厚重写实感；其余环境、植物、材质、局部场景元素可适度引入细腻半写实表现，另有部分装饰性元素可继续使用极简手绘简笔语言。整体应保留“主体偏2D、局部写实、局部简笔”的清晰层次关系。 整体气质轻盈、温柔、治愈、清新、诗意，带有文艺感与绘本感。色彩以低饱和、高明度、柔和通透的浅色系为主，避免浓烈对比、厚重综合色块和高饱和炫目视觉。背景倾向干净、简洁、留白充足，不过度堆叠信息，画面重视呼吸感、秩序感与视觉节奏。 写实部分不要过度摄影化，不要强烈商业修图感，不要走照片级写实路线；简笔部分不要复杂化，不追求真实结构与繁复刻画，应保留手绘的松弛感、稚拙感与亲和力。线条细而柔和，造型圆润、概括、克制，整体呈现“精致与天真并存”“真实与童趣并存”的视觉效果。 风格重点不是把所有内容统一成单一画法，而是保留“精细写实”与“简洁手绘”之间清晰可辨的差异，并让这种差异成为画面的核心风格特征。整体不做厚涂，不做3D，不做强戏剧光影，不做复杂纹样堆砌，不做过强体积塑造，不做商业海报式锐利修饰。",
+      "ref_image": "images/individual/FB/FB-034.webp"
+    },
+    {
+      "number": 281,
+      "code": "FG-011",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Black and White Horror Manga Style",
+      "author": "黑白恐怖漫画",
+      "traits_zh": "精密排线、高对比实黑、留白式悬念",
+      "ref_image": "images/individual/FG/FG-011.webp"
+    },
+    {
+      "number": 282,
+      "code": "FG-012",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Tite Kubo Bleach Manga Style",
+      "author": "久保带人《BLEACH》",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-012.webp"
+    },
+    {
+      "number": 283,
+      "code": "FG-013",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Tatsuki Fujimoto Chainsaw Man Manga Style",
+      "author": "藤本树《电锯人》",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-013.webp"
+    },
+    {
+      "number": 284,
+      "code": "FG-014",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Gege Akutami Jujutsu Kaisen Manga Style",
+      "author": "芥见下下《咒术回战》",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-014.webp"
+    },
+    {
+      "number": 285,
+      "code": "FG-015",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Masashi Kishimoto Naruto Manga Style",
+      "author": "岸本齐史《火影忍者》",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-015.webp"
+    },
+    {
+      "number": 286,
+      "code": "FG-016",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Eiichiro Oda One Piece Manga Style",
+      "author": "尾田荣一郎《海贼王》",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-016.webp"
+    },
+    {
+      "number": 287,
+      "code": "FC-030",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Flat Geometric Airbrush Grain Illustration",
+      "author": "扁平几何气刷颗粒插画",
+      "traits_zh": "扁平几何插图、夸张的不对称比例、柔和的气刷阴影、精细的印刷颗粒感。角色由几个超大尺寸、不对称的形状构建而成。大型物体是姿势的一部分，并改变轮廓。黑色剪纸面部特征。情感从全身姿态中传达出来。扁平颜色块带有清晰边缘；形状重叠处采用柔和的深色到颜色的喷雾渐变。精细的点刻颗粒主要位于墨水区域内部，在纸张上几乎不可见。",
+      "ref_image": "images/individual/FC/FC-030.webp"
+    },
+    {
+      "number": 288,
+      "code": "FC-031",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Modern Retro Rubber-Hose Cartoon Illustration",
+      "author": "美式现代复古橡皮管卡通插画",
+      "traits_zh": "灵感来自美式现代复古 Rubber-Hose 插画风格。但整体更加现代、明亮、干净、可爱。角色采用圆润、简洁、夸张的卡通造型，四肢像柔软的橡皮管一样自然弯曲和延伸，弱化真实关节与人体结构，让动作更自由、更有节奏感。整体以粗而流畅的黑色轮廓线搭配干净的平涂色块，减少复杂光影和厚重做旧效果。造型简洁时尚，比例可爱，表情有个性。整体清爽、协调、有设计感。画面具有轻松幽默、俏皮可爱和一点点怪趣感，动作夸张流畅，像带有爵士节奏的动态瞬间。整体视觉偏现代潮流插画、复古海报和独立品牌插画质感，干净、可爱、有辨识度，减少老旧胶片颗粒与过度怀旧感。",
+      "ref_image": "images/individual/FC/FC-031.webp"
+    },
+    {
+      "number": 289,
+      "code": "FE-066",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Dreams of the Mortal World: Red Chamber Color Illustration",
+      "author": "尘世梦影·彩绘红楼梦",
+      "traits_zh": "参考风格：尘世梦影：彩绘红楼梦， 孙温，但是整体略微明亮鲜润，亮度提升约15%，饱和度适度提升，画面适当留白有呼吸感，更符合现代年轻人审美",
+      "ref_image": "images/individual/FE/FE-066.webp"
+    },
+    {
+      "number": 290,
+      "code": "FE-067",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "The Legend of Sealed Book Animation Style",
+      "author": "天书奇谭",
+      "traits_zh": "",
+      "ref_image": "images/individual/FE/FE-067.webp"
+    },
+    {
+      "number": 291,
+      "code": "FB-035",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Charlie Mackesy Expressive Ink & Watercolor Storybook",
+      "author": "Charlie Mackesy",
+      "traits_zh": "参考绘本作者Charlie Mackesy",
+      "ref_image": "images/individual/FB/FB-035.webp"
+    },
+    {
+      "number": 292,
+      "code": "FB-036",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Liz Climo Minimal Animal Cartoon Storybook",
+      "author": "Liz Climo",
+      "traits_zh": "参考绘本作者Liz Climo",
+      "ref_image": "images/individual/FB/FB-036.webp"
+    },
+    {
+      "number": 293,
+      "code": "FB-037",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Naoko Takagi Warm Daily Life Storybook",
+      "author": "Naoko Takagi",
+      "traits_zh": "参考绘本作者Naoko Takagi",
+      "ref_image": "images/individual/FB/FB-037.webp"
+    },
+    {
+      "number": 294,
+      "code": "FB-038",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Yoko Sano Whimsical Crayon & Watercolor Storybook",
+      "author": "Yoko Sano",
+      "traits_zh": "参考绘本作者Yoko Sano",
+      "ref_image": "images/individual/FB/FB-038.webp"
+    },
+    {
+      "number": 295,
+      "code": "FB-039",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Emily Hughes Wild Lush Botanical Storybook",
+      "author": "Emily Hughes",
+      "traits_zh": "参考绘本作者Emily Hughes",
+      "ref_image": "images/individual/FB/FB-039.webp"
+    },
+    {
+      "number": 296,
+      "code": "FB-040",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Felicita Sala Cozy Kitchen & Nature Storybook",
+      "author": "Felicita Sala",
+      "traits_zh": "参考绘本作者Felicita Sala",
+      "ref_image": "images/individual/FB/FB-040.webp"
+    },
+    {
+      "number": 297,
+      "code": "FB-041",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Michael Grejniec Textured Paper Watercolor Storybook",
+      "author": "Michael Grejniec",
+      "traits_zh": "参考绘本作者Michael Grejniec",
+      "ref_image": "images/individual/FB/FB-041.webp"
+    },
+    {
+      "number": 298,
+      "code": "FB-042",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Jackie Morris Luminous Wildlife Watercolor Storybook",
+      "author": "Jackie Morris",
+      "traits_zh": "参考绘本作者Jackie Morris",
+      "ref_image": "images/individual/FB/FB-042.webp"
+    },
+    {
+      "number": 299,
+      "code": "FB-043",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Manuel Marsol Bold Acrylic Cinematic Storybook",
+      "author": "Manuel Marsol",
+      "traits_zh": "参考绘本作者Manuel Marsol",
+      "ref_image": "images/individual/FB/FB-043.webp"
+    },
+    {
+      "number": 300,
+      "code": "FB-044",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Suzy Lee Expressive Border Charcoal & Watercolor Storybook",
+      "author": "Suzy Lee",
+      "traits_zh": "参考绘本作者Suzy Lee",
+      "ref_image": "images/individual/FB/FB-044.webp"
+    },
+    {
+      "number": 301,
+      "code": "FB-045",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Komako Sakai Textured Acrylic & Charcoal Storybook",
+      "author": "Komako Sakai",
+      "traits_zh": "参考绘本作者Komako Sakai",
+      "ref_image": "images/individual/FB/FB-045.webp"
+    },
+    {
+      "number": 302,
+      "code": "FB-046",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Sydney Smith Luminous Atmospheric Watercolor Storybook",
+      "author": "Sydney Smith",
+      "traits_zh": "参考绘本作者Sydney Smith",
+      "ref_image": "images/individual/FB/FB-046.webp"
+    },
+    {
+      "number": 303,
+      "code": "FB-047",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Isabelle Arsenault Poetic Pencil & Gouache Storybook",
+      "author": "Isabelle Arsenault",
+      "traits_zh": "参考绘本作者Isabelle Arsenault",
+      "ref_image": "images/individual/FB/FB-047.webp"
+    },
+    {
+      "number": 304,
+      "code": "FB-048",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Júlia Sardà Ornate Gothic Whimsical Storybook",
+      "author": "Júlia Sardà",
+      "traits_zh": "参考绘本作者Júlia Sardà",
+      "ref_image": "images/individual/FB/FB-048.webp"
+    },
+    {
+      "number": 305,
+      "code": "FB-049",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Sophie Blackall Vintage Chinese Ink & Watercolor Storybook",
+      "author": "Sophie Blackall",
+      "traits_zh": "参考绘本作者Sophie Blackall",
+      "ref_image": "images/individual/FB/FB-049.webp"
+    },
+    {
+      "number": 306,
+      "code": "FB-050",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Katsumi Komagata Minimal Geometric Cut-Paper Storybook",
+      "author": "Katsumi Komagata",
+      "traits_zh": "参考绘本作者Katsumi Komagata",
+      "ref_image": "images/individual/FB/FB-050.webp"
+    },
+    {
+      "number": 307,
+      "code": "FB-051",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Kazuo Iwamura Warm Forest Animals Watercolor Storybook",
+      "author": "Kazuo Iwamura",
+      "traits_zh": "参考绘本作者Kazuo Iwamura",
+      "ref_image": "images/individual/FB/FB-051.webp"
+    },
+    {
+      "number": 308,
+      "code": "FB-052",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Keiko Sena Whimsical Collage Paper-Cut Storybook",
+      "author": "Keiko Sena",
+      "traits_zh": "参考绘本作者Keiko Sena",
+      "ref_image": "images/individual/FB/FB-052.webp"
+    },
+    {
+      "number": 309,
+      "code": "FB-053",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Rotraut Susanne Berner Bustling Wimmelbuch Line & Wash Storybook",
+      "author": "Rotraut Susanne Berner",
+      "traits_zh": "参考绘本作者Rotraut Susanne Berner",
+      "ref_image": "images/individual/FB/FB-053.webp"
+    },
+    {
+      "number": 310,
+      "code": "FB-054",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Wolf Erlbruch Philosophical Collage & Chalk Storybook",
+      "author": "Wolf Erlbruch",
+      "traits_zh": "参考绘本作者Wolf Erlbruch",
+      "ref_image": "images/individual/FB/FB-054.webp"
+    },
+    {
+      "number": 311,
+      "code": "FB-055",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Peter Sis Intricate Stippled Map & Fantasy Storybook",
+      "author": "Peter Sís",
+      "traits_zh": "参考绘本作者Peter Sis",
+      "ref_image": "images/individual/FB/FB-055.webp"
+    },
+    {
+      "number": 312,
+      "code": "FB-056",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Carll Cneut Ornate Flemish Baroque Gouache Storybook",
+      "author": "Carll Cneut",
+      "traits_zh": "参考绘本作者Carll Cneut",
+      "ref_image": "images/individual/FB/FB-056.webp"
+    },
+    {
+      "number": 313,
+      "code": "FB-057",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Benjamin Lacombe Gothic Romantic Gouache Storybook",
+      "author": "Benjamin Lacombe",
+      "traits_zh": "参考绘本作者Benjamin Lacombe",
+      "ref_image": "images/individual/FB/FB-057.webp"
+    },
+    {
+      "number": 314,
+      "code": "FB-058",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Rebecca Green Cozy Gouache & Colored Pencil Storybook",
+      "author": "Rébecca Green",
+      "traits_zh": "参考绘本作者Rebecca Green",
+      "ref_image": "images/individual/FB/FB-058.webp"
+    },
+    {
+      "number": 315,
+      "code": "FB-059",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Marianne Dubuc Gentle Forest Animal Watercolor Storybook",
+      "author": "Marianne Dubuc",
+      "traits_zh": "参考绘本作者Marianne Dubuc",
+      "ref_image": "images/individual/FB/FB-059.webp"
+    },
+    {
+      "number": 316,
+      "code": "FB-060",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Marla Frazee Playful Childlike Pencil & Watercolor Storybook",
+      "author": "Marla Frazee",
+      "traits_zh": "参考绘本作者Marla Frazee",
+      "ref_image": "images/individual/FB/FB-060.webp"
+    },
+    {
+      "number": 317,
+      "code": "FB-061",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Catarina Sobral Bold Geometric Midcentury Graphic Storybook",
+      "author": "Catarina Sobral",
+      "traits_zh": "参考绘本作者Catarina Sobral",
+      "ref_image": "images/individual/FB/FB-061.webp"
+    },
+    {
+      "number": 318,
+      "code": "FB-062",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Violeta Lopiz Poetic Minimal Ink & Botanical Storybook",
+      "author": "Violeta Lópiz",
+      "traits_zh": "参考绘本作者Violeta Lopiz",
+      "ref_image": "images/individual/FB/FB-062.webp"
+    },
+    {
+      "number": 319,
+      "code": "FB-063",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Mariachiara Di Giorgio Luminous Atmospheric Water & Nature Storybook",
+      "author": "Mariachiara Di Giorgio",
+      "traits_zh": "参考绘本作者Mariachiara Di Giorgio",
+      "ref_image": "images/individual/FB/FB-063.webp"
+    },
+    {
+      "number": 320,
+      "code": "FB-064",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "JiHyun Kim Deep Ocean Sunlit Watercolor Storybook",
+      "author": "JiHyun Kim",
+      "traits_zh": "参考绘本作者JiHyun Kim",
+      "ref_image": "images/individual/FB/FB-064.webp"
+    },
+    {
+      "number": 321,
+      "code": "FB-065",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Cai Gao Traditional Chinese Folk Warm Storybook",
+      "author": "蔡皋",
+      "traits_zh": "参考绘本作者蔡皋",
+      "ref_image": "images/individual/FB/FB-065.webp"
+    },
+    {
+      "number": 322,
+      "code": "FB-066",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Aiko Fukawa Cozy Domestic Life & Floral Gouache Storybook",
+      "author": "Aiko Fukawa / 布川爱子",
+      "traits_zh": "参考绘本作者Aiko Fukawa",
+      "ref_image": "images/individual/FB/FB-066.webp"
+    },
+    {
+      "number": 323,
+      "code": "FG-017",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Studio Ghibli Nostalgic Hand-Drawn Cel Anime & Painterly Landscape",
+      "author": "吉卜力 / Studio Ghibli",
+      "traits_zh": "参考吉卜力动画风格",
+      "ref_image": "images/individual/FG/FG-017.webp"
+    },
+    {
+      "number": 324,
+      "code": "FG-018",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Scissor Seven Season 1 Anime Style, Simple Composition, Highly Generalized Character Design",
+      "author": "小疯映画《刺客伍六七》 / Scissor Seven (Sharefun Studio)",
+      "traits_zh": "参考风格：小疯映画的刺客伍六七第一季，构图简单，角色高度概括",
+      "ref_image": "images/individual/FG/FG-018.webp"
+    },
+    {
+      "number": 325,
+      "code": "FG-019",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Cinematic American Comic Illustration, Expressive Anime Emotion, Digital Impasto",
+      "author": "高饱和电影感美漫插画 / Cinematic American Comic Illustration",
+      "traits_zh": "风格：高饱和电影感美漫插画（Cinematic American Comic Illustration），也可以称作 美漫线稿 × 日漫表情 × 数字厚涂风格。线条：黑色粗描边、密集排线、手绘刮擦纹理。上色：高饱和撞色、厚涂与赛璐璐结合。人物：日漫式夸张表情，美漫式面部结构。构图：广角透视、电影分镜、强烈的视觉冲突。质感：复古印刷漫画、数字厚涂、AI 插画的混合质感。角色：中国普通老百姓的形象",
+      "ref_image": "images/individual/FG/FG-019.webp"
+    },
+    {
+      "number": 326,
+      "code": "FG-020",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Retro Seinen Manga Line Art, American Narrative Illustration, Digital Cel Shading",
+      "author": "复古青年漫画与美式叙事插画 / Retro Seinen Manga & American Narrative Illustration",
+      "traits_zh": "复古漫画、半写实人物、日式青年漫画线稿、美式叙事插画、暖色低饱和、手绘墨线、复古纸张纹理、夸张表情、动态速度线、数字赛璐璐上色。",
+      "ref_image": "images/individual/FG/FG-020.webp"
+    },
+    {
+      "number": 327,
+      "code": "FG-021",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Korean Webtoon",
+      "author": "韩漫webtoon / Korean Webtoon",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-021.webp"
+    },
+    {
+      "number": 328,
+      "code": "FC-032",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Alphonse Mucha Art Nouveau Illustration",
+      "author": "阿尔丰斯·穆夏 / Alphonse Mucha",
+      "traits_zh": "",
+      "ref_image": "images/individual/FC/FC-032.webp"
+    },
+    {
+      "number": 329,
+      "code": "FG-022",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Spider-Man: Into the Spider-Verse Animation Style",
+      "author": "动画片《蜘蛛侠：平行宇宙》 / Spider-Man: Into the Spider-Verse",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-022.webp"
+    },
+    {
+      "number": 330,
+      "code": "FG-023",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Retro 90s Cel Anime & Korean Emotional Webtoon Illustration, Grainy Nostalgic Film Aesthetic",
+      "author": "复古日系赛璐璐与韩系情绪动画 / Retro 90s Cel Anime & Korean Mood Webtoon",
+      "traits_zh": "复古日系二维动画与现代韩系情绪漫画融合的插画风格，具有1990年代手绘赛璐璐动画的朴素视觉质感。二维平面绘制，清晰但略带自然手绘感的深色轮廓线，线条轻微不规则，轮廓简洁，细节适度省略。大面积平涂色块，硬边赛璐璐阴影，明暗层次简化，阴影以完整、清晰的形状呈现，几乎没有柔和渐变或复杂体积塑造。整体配色低饱和、暗调、褪色感，偏砖红、暗青绿、灰蓝、灰褐、褪色粉橙与米灰色，色彩之间具有克制的冷暖对比，暗部厚重，黑色深沉。背景采用概括性的色块、简化的形体与有限的细节，呈现二维动画背景美术的平面感，不刻意追求写实精度。全画面覆盖明显、均匀、细密的模拟胶片噪点，颗粒与画面色彩自然融合，轻微色彩漂移、柔和的旧胶片褪色感，带有细微的模拟影像粗糙度。画面具有克制的光影、略低的清晰度、自然的暗部色彩沉积，整体像经过模拟胶片扫描和统一调色处理的旧动画截图。视觉语言安静、内敛、忧郁、怀旧，带有轻微的梦境感和疏离感，质朴而不精致化，强调二维手绘痕迹、色彩氛围和年代质感。",
+      "ref_image": "images/individual/FG/FG-023.webp"
+    },
+    {
+      "number": 331,
+      "code": "FH-044",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Claude Monet",
+      "author": "莫奈 / Claude Monet",
+      "traits_zh": "",
+      "ref_image": "images/individual/FH/FH-044.webp"
+    },
+    {
+      "number": 332,
+      "code": "FI-001",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Apple Minimalist Tech Product Commercial Photography",
+      "author": "Apple / 苹果",
+      "traits_zh": "科技品牌极简商业摄影",
+      "ref_image": "images/individual/FI/FI-001.webp"
+    },
+    {
+      "number": 333,
+      "code": "FI-002",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "MUJI Japanese Naturalist Warm Home Photography",
+      "author": "MUJI / 无印良品",
+      "traits_zh": "日式自然主义家居品牌摄影",
+      "ref_image": "images/individual/FI/FI-002.webp"
+    },
+    {
+      "number": 334,
+      "code": "FI-003",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "IKEA Nordic Cozy Lifestyle Interior Photography",
+      "author": "IKEA / 宜家",
+      "traits_zh": "北欧温馨日常家居品牌摄影",
+      "ref_image": "images/individual/FI/FI-003.webp"
+    },
+    {
+      "number": 335,
+      "code": "FI-004",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Aesop Earthy Terrazzo Minimalist Botanical Space Photography",
+      "author": "Aesop / 伊索",
+      "traits_zh": "澳洲极简矿物美学品牌空间摄影",
+      "ref_image": "images/individual/FI/FI-004.webp"
+    },
+    {
+      "number": 336,
+      "code": "FI-005",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Nike Dynamic Athletic Action & Dramatic Contrast Photography",
+      "author": "Nike / 耐克",
+      "traits_zh": "运动品牌高对比高动态广告摄影",
+      "ref_image": "images/individual/FI/FI-005.webp"
+    },
+    {
+      "number": 337,
+      "code": "FI-006",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Patagonia Rugged Wilderness & Extreme Outdoor Documentary",
+      "author": "Patagonia / 巴塔哥尼亚",
+      "traits_zh": "户外探险品牌原生态自然纪实摄影",
+      "ref_image": "images/individual/FI/FI-006.webp"
+    },
+    {
+      "number": 338,
+      "code": "FI-007",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Gucci 1970s Vintage Glamour Cinematic Editorial Photography",
+      "author": "Gucci / 古驰",
+      "traits_zh": "意大利奢侈品牌1970年代复古时尚大片",
+      "ref_image": "images/individual/FI/FI-007.webp"
+    },
+    {
+      "number": 339,
+      "code": "FI-008",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Jacquemus French Riviera Sun-Drenched Minimal Fashion Photography",
+      "author": "Jacquemus / 雅克慕斯",
+      "traits_zh": "法国极简阳光时装大片摄影",
+      "ref_image": "images/individual/FI/FI-008.webp"
+    },
+    {
+      "number": 340,
+      "code": "FI-009",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "National Geographic Epic Wildlife & Cultural Documentary Photography",
+      "author": "National Geographic / 国家地理",
+      "traits_zh": "美国自然探索与人文纪实摄影杂志",
+      "ref_image": "images/individual/FI/FI-009.webp"
+    },
+    {
+      "number": 341,
+      "code": "FI-010",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Vogue Haute Couture Dramatic Lighting Fashion Editorial",
+      "author": "Vogue / 时尚杂志",
+      "traits_zh": "国际高级时装大片与戏剧光影杂志",
+      "ref_image": "images/individual/FI/FI-010.webp"
+    },
+    {
+      "number": 342,
+      "code": "FI-011",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Kinfolk Slow-Living Low-Saturation Natural Light Photography",
+      "author": "Kinfolk",
+      "traits_zh": "低饱和慢生活方式独立杂志摄影",
+      "ref_image": "images/individual/FI/FI-011.webp"
+    },
+    {
+      "number": 343,
+      "code": "FI-012",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Wallpaper* Architectural Modernist Geometric Interior Photography",
+      "author": "Wallpaper*",
+      "traits_zh": "英国现代建筑与几何室内设计杂志摄影",
+      "ref_image": "images/individual/FI/FI-012.webp"
+    },
+    {
+      "number": 344,
+      "code": "FI-013",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "i-D Raw Youth Subculture Direct-Flash Portrait Photography",
+      "author": "i-D",
+      "traits_zh": "英国青年街头亚文化硬直闪肖像杂志",
+      "ref_image": "images/individual/FI/FI-013.webp"
+    },
+    {
+      "number": 345,
+      "code": "FI-014",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Dazed Avant-Garde Experimental Fashion & Expressive Mood Photography",
+      "author": "Dazed",
+      "traits_zh": "英国前卫实验时尚与青年文化杂志",
+      "ref_image": "images/individual/FI/FI-014.webp"
+    },
+    {
+      "number": 346,
+      "code": "FI-015",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "The Gentlewoman Restrained Monochrome Modern Female Portrait",
+      "author": "The Gentlewoman",
+      "traits_zh": "英国克制现代女性黑白肖像杂志",
+      "ref_image": "images/individual/FI/FI-015.webp"
+    },
+    {
+      "number": 347,
+      "code": "FI-016",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Annie Leibovitz Cinematic Staged Narrative Portrait Photography",
+      "author": "Annie Leibovitz / 安妮·莱博维茨",
+      "traits_zh": "美国电影感置景与叙事肖像摄影大师",
+      "ref_image": "images/individual/FI/FI-016.webp"
+    },
+    {
+      "number": 348,
+      "code": "FI-017",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Richard Avedon Stark White Studio Pure Black-and-White Portrait",
+      "author": "Richard Avedon / 理查德·阿维顿",
+      "traits_zh": "美国无缝纯白影棚纯黑白肖像摄影大师",
+      "ref_image": "images/individual/FI/FI-017.webp"
+    },
+    {
+      "number": 349,
+      "code": "FI-018",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Peter Lindbergh Natural Raw Windblown Monochrome Fashion Photography",
+      "author": "Peter Lindbergh / 彼得·林德伯格",
+      "traits_zh": "德国素颜自然人文黑白时尚摄影大师",
+      "ref_image": "images/individual/FI/FI-018.webp"
+    },
+    {
+      "number": 350,
+      "code": "FI-019",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Helmut Newton High-Contrast Bold Monochrome Seductive Noir",
+      "author": "Helmut Newton / 赫尔穆特·牛顿",
+      "traits_zh": "德裔澳大利亚黑白高反差冷艳时尚摄影大师",
+      "ref_image": "images/individual/FI/FI-019.webp"
+    },
+    {
+      "number": 351,
+      "code": "FI-020",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Steve McCurry Saturated Soulful Humanist Cultural Portrait",
+      "author": "Steve McCurry / 史蒂夫·麦凯瑞",
+      "traits_zh": "美国国家地理人文摄影大师，代表作：《阿富汗少女》",
+      "ref_image": "images/individual/FI/FI-020.webp"
+    },
+    {
+      "number": 352,
+      "code": "FI-021",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Martin Parr Saturated Direct-Flash Satirical Everyday Documentary",
+      "author": "Martin Parr / 马丁·帕尔",
+      "traits_zh": "英国高饱和直闪讽刺日常纪实摄影大师，玛格南图片社成员",
+      "ref_image": "images/individual/FI/FI-021.webp"
+    },
+    {
+      "number": 353,
+      "code": "FI-022",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Gregory Crewdson Twilight Cinematic Mystery Staged Photography",
+      "author": "Gregory Crewdson / 格雷戈里·克鲁德森",
+      "traits_zh": "美国电影级大型置景戏剧摄影大师，代表作：《黄昏》《玫瑰之下》",
+      "ref_image": "images/individual/FI/FI-022.webp"
+    },
+    {
+      "number": 354,
+      "code": "FI-023",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Saul Leiter Poetic Rainy Street & Window Reflection Color Photography",
+      "author": "Saul Leiter / 索尔·莱特",
+      "traits_zh": "美国诗意街头倒影与彩色胶片摄影先驱，代表作：《Early Color》",
+      "ref_image": "images/individual/FI/FI-023.webp"
+    },
+    {
+      "number": 355,
+      "code": "FI-024",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Slim Aarons Luxurious Poolside Resort & Villa High-Society Photography",
+      "author": "Slim Aarons / 斯利姆·亚伦斯",
+      "traits_zh": "美国复古名流度假摄影大师，代表作：《池畔闲谈》(Poolside Gossip)",
+      "ref_image": "images/individual/FI/FI-024.webp"
+    },
+    {
+      "number": 356,
+      "code": "FI-025",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Daido Moriyama Grainy High-Contrast Noir Street Photography",
+      "author": "Daido Moriyama / 森山大道",
+      "traits_zh": "日本粗颗粒高反差黑白街头摄影大师，代表作：《野犬》《新宿》",
+      "ref_image": "images/individual/FI/FI-025.webp"
+    },
+    {
+      "number": 357,
+      "code": "FI-026",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Andreas Gursky Monumental Scale Repetitive Geometric Architecture Photography",
+      "author": "Andreas Gursky / 安德烈亚斯·古尔斯基",
+      "traits_zh": "德国超大画幅上帝视角几何秩序摄影大师，代表作：《莱茵河二号》《99美分》",
+      "ref_image": "images/individual/FI/FI-026.webp"
+    },
+    {
+      "number": 358,
+      "code": "FI-027",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Wes Anderson Pastel Symmetry & Retro Whimsical Cinematic Aesthetic",
+      "author": "Wes Anderson / 韦斯·安德森",
+      "traits_zh": "美国对称美学与马卡龙色调电影导演，代表作：《布达佩斯大饭店》《月升王国》",
+      "ref_image": "images/individual/FI/FI-027.webp"
+    },
+    {
+      "number": 359,
+      "code": "FI-028",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Wong Kar-wai Hong Kong Retro Neon Glow Atmospheric Cinematic Mood",
+      "author": "Wong Kar-wai / 王家卫",
+      "traits_zh": "中国香港复古港风与霓虹光影电影导演，代表作：《花样年华》《重庆森林》《堕落天使》",
+      "ref_image": "images/individual/FI/FI-028.webp"
+    },
+    {
+      "number": 360,
+      "code": "FI-029",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Stanley Kubrick One-Point Perspective Cold Symmetrical Sci-Fi Cinema",
+      "author": "Stanley Kubrick / 斯坦利·库布里克",
+      "traits_zh": "美国一点透视与冷峻理性科幻电影导演，代表作：《2001太空漫游》《闪灵》",
+      "ref_image": "images/individual/FI/FI-029.webp"
+    },
+    {
+      "number": 361,
+      "code": "FI-030",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "David Fincher Desaturated Moody Green-Toned Precision Thriller Cinema",
+      "author": "David Fincher / 大卫·芬奇",
+      "traits_zh": "美国低饱和冷调心理悬疑电影导演，代表作：《七宗罪》《搏击俱乐部》《消失的爱人》",
+      "ref_image": "images/individual/FI/FI-030.webp"
+    },
+    {
+      "number": 362,
+      "code": "FI-031",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Taobao E-Commerce Product Commercial Photography",
+      "author": "淘宝电商图 / Taobao E-Commerce",
+      "traits_zh": "",
+      "ref_image": "images/individual/FI/FI-031.webp"
+    },
+    {
+      "number": 363,
+      "code": "FI-032",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "iPhone 17 Candid Everyday Snapshot Photography",
+      "author": "iPhone 17 随手拍 / iPhone 17 Snapshot",
+      "traits_zh": "",
+      "ref_image": "images/individual/FI/FI-032.webp"
+    },
+    {
+      "number": 364,
+      "code": "FI-033",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Security Camera CCTV & Doorbell Surveillance Footage Photography",
+      "author": "监控摄像头截屏 / Security Camera Screenshot",
+      "traits_zh": "安防监控摄像头广角鱼眼与夜视真实视频录像截屏",
+      "ref_image": "images/individual/FI/FI-033.webp"
+    },
+    {
+      "number": 365,
+      "code": "FI-034",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "DJI Drone Cinematic Aerial Landscape Photography",
+      "author": "大疆无人机航拍 / DJI Drone Aerial",
+      "traits_zh": "大疆无人机高清高空俯拍与全景航拍摄影",
+      "ref_image": "images/individual/FI/FI-034.webp"
+    },
+    {
+      "number": 366,
+      "code": "FE-068",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Tangshan Shadow Puppet",
+      "author": "唐山皮影",
+      "traits_zh": "",
+      "ref_image": "images/individual/FE/FE-068.webp"
+    },
+    {
+      "number": 367,
+      "code": "FG-024",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Makoto Shinkai Your Name",
+      "author": "新海诚《你的名字。》 / Makoto Shinkai Your Name",
+      "traits_zh": "",
+      "ref_image": "images/individual/FG/FG-024.webp"
+    },
+    {
+      "number": 368,
+      "code": "FG-025",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Perler Bead Pixel Art",
+      "author": "拼豆像素画",
+      "traits_zh": "规则排列的圆形拼豆珠孔网格、像素对齐结构、手工塑料熔珠轻微颗粒肌理与受热微熔接痕迹、鲜明纯正的平涂色彩、清晰硬朗的阶梯状像素边缘",
+      "ref_image": "images/individual/FG/FG-025.webp"
+    },
+    {
+      "number": 369,
+      "code": "FF-018",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Low Poly Art",
+      "author": "低多边形艺术",
+      "traits_zh": "硬朗分明的低多边形三角面建模网格、无平滑着色的刻面平涂着色、锐利几何转折棱线、极简棱角分块、带有定向光漫反射明暗几何面、无细分曲面",
+      "ref_image": "images/individual/FF/FF-018.webp"
+    },
+    {
+      "number": 370,
+      "code": "FF-019",
+      "group": "FF",
+      "group_name": "3D黏土毛毡与纸雕",
+      "name_en": "Hyperreal 3D Cartoon Portrait",
+      "author": "超现实 3D 卡通肖像",
+      "traits_zh": "超现实 3D 卡通肖像，超大头部，夸张但可辨识的面部特征，真实的皮肤毛孔，细微皱纹，自然瑕疵，次表面散射，逼真的眼睛，详细的发丝，[标志性服装]，[富有表现力的姿势]，幽默的比例，逼真的皮肤/毛发着色器，高分辨率 PBR 纹理，照片级真实 CGI 渲染，电影工作室灯光",
+      "ref_image": "images/individual/FF/FF-019.webp"
+    },
+    {
+      "number": 371,
+      "code": "FC-033",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Pop Art",
+      "author": "波普艺术 / Pop Art",
+      "traits_zh": "",
+      "ref_image": "images/individual/FC/FC-033.webp"
+    },
+    {
+      "number": 372,
+      "code": "FI-035",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Next-Gen Open-World In-Engine Aesthetic",
+      "author": "次世代开放世界实机美学",
+      "traits_zh": "次世代开放世界实机美学（RAGE引擎升级版 / UE5 Lumen + Nanite 级别的半写实渲染）。高密度的生活化环境叙事，极具呼吸感的抓拍构图。 整体追求一种高度自然、真实、丰富且具有生活气息的次世代游戏视觉质感。画面既具有顶级3A游戏的精细度，又保留真实世界摄影的自然光线、空间氛围。 高饱和撞色设计。",
+      "ref_image": "images/individual/FI/FI-035.webp"
+    },
+    {
+      "number": 373,
+      "code": "FG-026",
+      "group": "FG",
+      "group_name": "动漫和赛璐璐",
+      "name_en": "Japanese Pop Sticker Anime Poster",
+      "author": "日系波普潮流贴纸风",
+      "traits_zh": "日系波普动漫海报插画、满版构图、高饱和赛璐璐平涂、粗描边潮流贴纸质感、强烈广角镜头畸变与冲击力透视视角、动态活泼、主题拟人化装饰与约5个主题配套道具环绕、高密度主题小元素铺满全画背景、整体色彩严格统一在主题色系内、可选带粗描边与主题点缀的泡泡体文字",
+      "ref_image": "images/individual/FG/FG-026.webp"
+    },
+    {
+      "number": 374,
+      "code": "FC-034",
+      "group": "FC",
+      "group_name": "现代平面艺术",
+      "name_en": "Modern European Gouache & Colored Pencil Illustration",
+      "author": "现代艺术水粉插画风",
+      "traits_zh": "现代欧洲独立艺术插画，平面设计感强烈的手绘水粉与彩色铅笔混合媒介，鲜明纯净的色彩，大胆而克制的互补色搭配，大面积几何化色块，不规则的手工绘画边缘，轻微干笔纹理与细密铅笔排线。人物五官夸张但非幼态，纤细四肢与宽松大廓形服装形成比例反差。自然白背景，非对称平衡构图，强调剪影、形状节奏与负空间，弱化立体光影。",
+      "ref_image": "images/individual/FC/FC-034.webp"
+    },
+    {
+      "number": 375,
+      "code": "FI-036",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Surreal Naturalist 35mm Cinema Photography",
+      "author": "超现实自然主义电影摄影风",
+      "traits_zh": "超现实自然主义电影摄影，以真实皮肤、动物毛发、织物、环境光和物理空间表现不可能的奇幻事物。利用人与巨型生物的尺度反差创造奇观，不依赖魔法光效。人物自然松弛，明亮户外日光、柔和侧光、轻微胶片质感，35mm电影镜头，平视近景，巨型主体局部出框。",
+      "ref_image": "images/individual/FI/FI-036.webp"
+    },
+    {
+      "number": 376,
+      "code": "FI-037",
+      "group": "FI",
+      "group_name": "写实摄影与视觉大片",
+      "name_en": "Organic Bioluminescent Fantasy Cinema",
+      "author": "有机生物发光奇幻电影风",
+      "traits_zh": "电影级有机生物幻想美学，融合真实自然生态、幻想生物设计与微距电影摄影。生物拥有可信的有机结构，柔软羽毛、半透明花瓣、植物纤维与细密绒毛；微小生物光自然分布在组织内部，透过材质并照亮附近环境。深青绿色背景、珍珠白与琥珀金主体、局部珊瑚橙，湿润苔藓、水面反射与克制景深。",
+      "ref_image": "images/individual/FI/FI-037.webp"
+    },
+    {
+      "number": 377,
+      "code": "FH-045",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Avant-Garde Graphic Silhouette 2D Animation",
+      "author": "先锋图形艺术动画风",
+      "traits_zh": "先锋欧美独立二维动画，强调大胆几何剪影、极端身体比例、弧形轮廓和鲜明平面构成。深靛蓝、午夜黑、珊瑚红、橙黄高对比配色，大面积色块结合局部蓝紫渐变，保留局部干笔刷痕和粗细有别的绘画纹理，以形状、疏密、纵横节奏与负空间制造戏剧性，夸张透视与富有情绪的眼睛。",
+      "ref_image": "images/individual/FH/FH-045.webp"
+    },
+    {
+      "number": 378,
+      "code": "FB-067",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "Dreamy Romantic Botanical Portrait Illustration",
+      "author": "梦幻繁花艺术插画风",
+      "traits_zh": "现代浪漫主义梦幻植物插画，融合装饰性植物艺术、超现实童话与细腻水粉、彩色铅笔般的手绘表现。人物比例优雅修长，肌肤柔润如瓷、象牙白与蜜桃粉细腻渐变，波浪头发以流动轮廓与细密方向性笔触表现，巨型花朵、宽叶、纤细枝条与人物动物紧密交叠形成满版装饰构图，晴空蓝、翡翠绿、象牙白、蜜桃粉、珊瑚红配色，平滑肌肤与细密花瓣毛发形成材质反差。",
+      "ref_image": "images/individual/FB/FB-067.webp"
+    },
+    {
+      "number": 379,
+      "code": "FH-046",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Nocturnal Aurora Bioluminescent Forest 2D Fantasy",
+      "author": "暗夜荧光森林手绘幻想风",
+      "traits_zh": "暗夜荧光森林幻想艺术，精品独立二维手绘动画电影背景，融合数字水粉、表现性绘画与梦境生态艺术。以深靛蓝、午夜蓝、电光青、冷紫色与孔雀绿为主，远处森林间出现极光般流动的青绿色光带，与近处深黑树木剪影形成反差，巨大树干与垂落植物建立前景框架，中景清晰动物剪影，细腻手绘纹理、平面化色块与丰富空间纵深。",
+      "ref_image": "images/individual/FH/FH-046.webp"
+    },
+    {
+      "number": 380,
+      "code": "FH-047",
+      "group": "FH",
+      "group_name": "先锋实验与综合媒介",
+      "name_en": "Vintage European Sculptural Tempera Animation",
+      "author": "复古欧洲雕塑感手绘动画风",
+      "traits_zh": "复古欧洲独立艺术动画，融合民间人物绘画、几何化雕塑造型与细腻蛋彩、水粉般的手绘质感。人物采用艺术化比例、大面积概括性发型、半睁杏仁眼、红润鼻尖与脸颊、细小雀斑及克制疏离神情；服装采用大胆体块、手绘几何纹样及方向性纤维笔触；大面积低饱和单色背景，正面半身肖像，橄榄绿、墨黑、象牙白与深朱红古典克制配色。",
+      "ref_image": "images/individual/FH/FH-047.webp"
+    },
+    {
+      "number": 381,
+      "code": "FE-069",
+      "group": "FE",
+      "group_name": "新国风与传统工艺",
+      "name_en": "Ethereal Oriental Stylized 3D Art Animation",
+      "author": "东方清透三维艺术动画风",
+      "traits_zh": "东方清透风格化三维艺术动画，融合中国古典雕塑、东方水墨意境及极简服装设计。修长非写实头身比例、简洁立体五官、哑光肌肤、平视正脸与克制神态。交领、宽袖、长袍、披肩构成明确几何剪影，柔软丝绸与半透明薄纱自然垂坠；高明度低饱和的月白、雾蓝、青绿与淡朱砂、灰紫配色，极简浅灰蓝背景与柔和漫射光、轻微地面反射。",
+      "ref_image": "images/individual/FE/FE-069.webp"
+    },
+    {
+      "number": 382,
+      "code": "FB-068",
+      "group": "FB",
+      "group_name": "经典绘本叙事",
+      "name_en": "European Folk Sculptural Tempera Painting",
+      "author": "欧洲民间雕塑绘画风",
+      "traits_zh": "欧洲民间艺术与当代独立手绘动画美学融合，采用哑光蛋彩、水粉与细腻油彩混合绘画质感，具有雕塑式人物造型与诗意超现实主义气息。人物采用大胆几何化体块、圆弧形身体轮廓、宽大斗篷与简洁雕塑式五官；服装大面积色块配细密手绘圆点、菱形格纹与植物纹样；深青蓝、墨绿、青黑冷色湿地环境配局部朱红服饰与暖橙光源，质朴诗意富有民间寓言感。",
+      "ref_image": "images/individual/FB/FB-068.webp"
+    }
+  ]
+}
